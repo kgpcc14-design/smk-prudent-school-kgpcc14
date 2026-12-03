@@ -325,6 +325,9 @@ ul {
     border: 1px solid var(--border);
     border-radius: 10px;
     cursor: pointer;
+    position: relative;
+    z-index: 120;
+    touch-action: manipulation;
 }
 
 .hamburger span {
@@ -1949,16 +1952,19 @@ ul {
     }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 960px) {
     .hamburger {
         display: flex;
     }
 
     .nav-links {
         position: fixed;
-        top: 70px;
+        top: 72px;
         right: 4%;
         left: 4%;
+        max-height: calc(100vh - 90px);
+        overflow-y: auto;
+        z-index: 1100;
         flex-direction: column;
         background: var(--surface-strong);
         border: 1px solid var(--border);
@@ -1966,6 +1972,7 @@ ul {
         padding: 16px;
         gap: 8px;
         backdrop-filter: blur(20px);
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
         display: none;
     }
 
@@ -1977,7 +1984,35 @@ ul {
     .nav-link {
         width: 100%;
         text-align: center;
+        justify-content: center;
     }
+
+    .nav-item-dropdown {
+        width: 100%;
+    }
+
+    .nav-item-dropdown .dropdown-menu {
+        display: none;
+        position: static;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        box-shadow: none;
+        background: rgba(37, 99, 235, 0.08);
+        margin-top: 6px;
+        min-width: 0;
+    }
+
+    .nav-item-dropdown.mobile-open .dropdown-menu {
+        display: block;
+    }
+
+    .nav-item-dropdown.mobile-open .dropdown-caret {
+        transform: rotate(180deg);
+    }
+}
+
+@media (max-width: 768px) {
 
     .orbit-container {
         width: 290px;
@@ -2909,21 +2944,6 @@ ul {
 }
 
 @media (max-width: 768px) {
-    .nav-item-dropdown {
-        width: 100%;
-    }
-
-    .dropdown-menu {
-        position: static;
-        opacity: 1;
-        visibility: visible;
-        transform: none;
-        box-shadow: none;
-        background: rgba(37, 99, 235, 0.06);
-        margin-top: 6px;
-        min-width: 0;
-    }
-
     .docs-grid,
     .content-hub-grid {
         grid-template-columns: 1fr;

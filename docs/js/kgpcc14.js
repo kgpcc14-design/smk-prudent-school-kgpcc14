@@ -31,26 +31,59 @@
     /* ----------------------------------------------------------------------
        2. Mobile Navigation Drawer
        ---------------------------------------------------------------------- */
-    hamburgerBtn?.addEventListener("click", () => {
+    const closeMobileMenu = () => {
+        navLinks?.classList.remove("open");
+        hamburgerBtn?.classList.remove("open");
+        hamburgerBtn?.setAttribute("aria-expanded", "false");
+        document.querySelectorAll(".nav-item-dropdown.mobile-open").forEach((item) => {
+            item.classList.remove("mobile-open");
+        });
+    };
+
+    hamburgerBtn?.addEventListener("click", (e) => {
+        e.stopPropagation();
         const isOpen = navLinks.classList.toggle("open");
         hamburgerBtn.classList.toggle("open", isOpen);
         hamburgerBtn.setAttribute("aria-expanded", String(isOpen));
     });
 
+    document.querySelectorAll(".dropdown-trigger").forEach((trigger) => {
+        trigger.addEventListener("click", (e) => {
+            if (window.innerWidth <= 960) {
+                e.preventDefault();
+                e.stopPropagation();
+                const parent = trigger.closest(".nav-item-dropdown");
+                const willOpen = !parent?.classList.contains("mobile-open");
+                document.querySelectorAll(".nav-item-dropdown.mobile-open").forEach((item) => {
+                    if (item !== parent) item.classList.remove("mobile-open");
+                });
+                parent?.classList.toggle("mobile-open", willOpen);
+                trigger.setAttribute("aria-expanded", String(willOpen));
+            }
+        });
+    });
+
     navItems.forEach((link) => {
+        if (link.classList.contains("dropdown-trigger")) return;
         link.addEventListener("click", () => {
-            navLinks.classList.remove("open");
-            hamburgerBtn?.classList.remove("open");
-            hamburgerBtn?.setAttribute("aria-expanded", "false");
+            closeMobileMenu();
         });
     });
 
     document.querySelectorAll(".dropdown-link").forEach((link) => {
         link.addEventListener("click", () => {
-            navLinks.classList.remove("open");
-            hamburgerBtn?.classList.remove("open");
-            hamburgerBtn?.setAttribute("aria-expanded", "false");
+            closeMobileMenu();
         });
+    });
+
+    document.addEventListener("click", (e) => {
+        if (
+            navLinks?.classList.contains("open") &&
+            !navLinks.contains(e.target) &&
+            !hamburgerBtn?.contains(e.target)
+        ) {
+            closeMobileMenu();
+        }
     });
 
     /* ----------------------------------------------------------------------
