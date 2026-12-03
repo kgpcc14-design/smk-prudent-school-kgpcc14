@@ -1,4 +1,4 @@
-﻿    <header class="site-header" id="siteHeader">
+    <header class="site-header" id="siteHeader">
         <div class="container nav-container">
             <a href="#beranda" class="brand" aria-label="SMK Prudent School Beranda">
                 <div class="brand-logo">

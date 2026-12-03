@@ -19,6 +19,8 @@
     const savedTheme = localStorage.getItem("prudent-theme");
     if (savedTheme === "light" || savedTheme === "dark") {
         htmlEl.setAttribute("data-theme", savedTheme);
+    } else if (!htmlEl.getAttribute("data-theme")) {
+        htmlEl.setAttribute("data-theme", "dark");
     }
 
     themeToggle?.addEventListener("click", () => {
@@ -26,6 +28,13 @@
         const next = current === "dark" ? "light" : "dark";
         htmlEl.setAttribute("data-theme", next);
         localStorage.setItem("prudent-theme", next);
+        themeToggle.setAttribute(
+            "aria-label",
+            next === "light" ? "Aktifkan mode malam" : "Aktifkan mode siang"
+        );
+        if (typeof showToast === "function") {
+            showToast(next === "light" ? "Mode Siang aktif ☀️" : "Mode Malam aktif 🌙");
+        }
     });
 
     /* ----------------------------------------------------------------------

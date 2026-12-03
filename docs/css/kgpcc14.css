@@ -207,6 +207,7 @@ ul {
     align-items: center;
     justify-content: space-between;
     gap: 20px;
+    position: relative;
 }
 
 .brand {
@@ -1955,16 +1956,19 @@ ul {
 @media (max-width: 960px) {
     .hamburger {
         display: flex;
+        z-index: 1300;
+        pointer-events: auto;
     }
 
     .nav-links {
-        position: fixed;
-        top: 72px;
-        right: 4%;
-        left: 4%;
-        max-height: calc(100vh - 90px);
+        position: absolute;
+        top: calc(100% + 10px);
+        right: 0;
+        left: 0;
+        max-height: calc(100vh - 96px);
         overflow-y: auto;
-        z-index: 1100;
+        -webkit-overflow-scrolling: touch;
+        z-index: 1200;
         flex-direction: column;
         background: var(--surface-strong);
         border: 1px solid var(--border);
@@ -1972,6 +1976,7 @@ ul {
         padding: 16px;
         gap: 8px;
         backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
         box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
         display: none;
     }

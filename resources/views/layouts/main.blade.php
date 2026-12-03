@@ -12,7 +12,7 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
         rel="stylesheet" />
-    <link rel="stylesheet" href="{{ asset('css/kgpcc14.css') }}" />
+    <link rel="stylesheet" href="{{ asset('css/kgpcc14.css') }}?v=20261203-2" />
 </head>
 
 <body>
@@ -33,7 +33,7 @@
 
     @include('partials.footer')
 
-    <script src="{{ asset('js/kgpcc14.js') }}"></script>
+    <script src="{{ asset('js/kgpcc14.js') }}?v=20261203-2"></script>
 </body>
 
 </html>
