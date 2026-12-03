@@ -1,4 +1,4 @@
-﻿        <section id="tentang" class="section about-section">
+        <section id="tentang" class="section about-section">
             <div class="container">
                 <div class="section-header centered reveal-up">
                     <span class="section-tag">TENTANG KAMI</span>

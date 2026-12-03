@@ -200,7 +200,7 @@
                                 <figure class="gallery-item alumni-photo-frame"
                                     data-title="Foto Perwakilan Alumni DKV — Rafly Dyfa Erlangga"
                                     data-tag="Jejak Alumni DKV — SMK Prudent School"
-                                    data-image="assets/alumni-dkv.jpg"
+                                    data-image="{{ asset('images/school/alumni-dkv.jpg') }}"
                                     data-desc="Rafly Dyfa Erlangga, Alumni Desain Komunikasi Visual (DKV) SMK Prudent School — Saat Ini: Designer Grafis di PT Central LED."
                                     tabindex="0" role="button">
                                     <img src="{{ asset('images/school/alumni-dkv.jpg') }}"
@@ -361,6 +361,28 @@
                                     <span>Bangun kemampuan administrasi, tingkatkan keterampilan komunikasi, dan jadilah
                                         bagian dari dunia kerja yang profesional.</span>
                                 </div>
+                            </div>
+
+                            <div class="bento-card bento-full alumni-showcase-card">
+                                <div class="alumni-text">
+                                    <span class="section-tag">JEJAK ALUMNI MPLB</span>
+                                    <h4>🎓 Foto Perwakilan Alumni MPLB</h4>
+                                    <p>
+                                        <strong>Ka Alsha</strong> — Alumni Manajemen Perkantoran dan Layanan Bisnis (MPLB)
+                                        SMK Prudent School yang aktif, terampil dalam pelayanan prima serta surat-menyurat,
+                                        dan berkarier di bidang pelayanan serta administrasi.
+                                    </p>
+                                    <p class="muted-text">Klik foto di samping untuk melihat poster alumni dalam ukuran penuh.</p>
+                                </div>
+                                <figure class="gallery-item alumni-photo-frame"
+                                    data-title="Foto Perwakilan Alumni MPLB — Ka Alsha"
+                                    data-tag="Jejak Alumni MPLB — SMK Prudent School"
+                                    data-image="{{ asset('images/school/alumni-mplb.jpg') }}"
+                                    data-desc="Ka Alsha, Alumni Manajemen Perkantoran dan Layanan Bisnis (MPLB) SMK Prudent School. Langkah kecil hari ini, untuk kesuksesan esok hari."
+                                    tabindex="0" role="button">
+                                    <img src="{{ asset('images/school/alumni-mplb.jpg') }}"
+                                        alt="Foto Perwakilan Alumni MPLB — Ka Alsha" loading="lazy" />
+                                </figure>
                             </div>
                         </div>
                     </article>
@@ -540,7 +562,7 @@
                                 <figure class="gallery-item alumni-photo-frame"
                                     data-title="Foto Perwakilan Alumni TKJ — Daffa Firlana"
                                     data-tag="Jejak Alumni TKJ — SMK Prudent School"
-                                    data-image="assets/alumni-tkj.jpg"
+                                    data-image="{{ asset('images/school/alumni-tkj.jpg') }}"
                                     data-desc="Daffa Firlana, Alumni Teknik Komputer dan Jaringan (TKJ) SMK Prudent School — Saat Ini: Operator CCTV Divisi IRGA PT Mayora Indah Tbk."
                                     tabindex="0" role="button">
                                     <img src="{{ asset('images/school/alumni-tkj.jpg') }}"

@@ -367,53 +367,36 @@
 
                     <div class="gallery-grid">
                         <figure class="gallery-item glass-card reveal-up delay-1" data-category="poster-jualan"
-                            data-title="Poster Promosi Produk Unggulan"
-                            data-tag="Poster Jualan — Produk Perusahaan"
-                            data-icon="🛍️"
-                            data-desc="Poster promosi produk pilihan Kelompok 014 dengan penawaran spesial dan pemesanan langsung melalui tautan resmi penjualan."
+                            data-title="Promo Produk Unggulan — Pick Your Favorite"
+                            data-tag="Poster Jualan — Minuman Unggulan"
+                            data-image="{{ asset('images/school/poster-promo-1.jpg') }}"
+                            data-desc="Poster promosi produk unggulan Kelompok 014: Iced Coffe 5K dan Milky Blend 8K. Pesan sekarang melalui tautan resmi penjualan."
                             tabindex="0" role="button">
-                            <div class="gallery-thumb poster-promo-thumb promo-blue">
-                                <span class="thumb-tag">Poster Jualan</span>
-                                <span class="thumb-art" aria-hidden="true">🛍️</span>
-                                <span class="promo-label">PROMO PRODUK UNGGULAN</span>
+                            <div class="gallery-thumb poster-photo-thumb">
+                                <img src="{{ asset('images/school/poster-promo-1.jpg') }}"
+                                    alt="Poster Promo Produk Unggulan — Iced Coffe & Milky Blend" loading="lazy" />
+                                <span class="thumb-tag">Promo Unggulan</span>
                             </div>
                             <figcaption>
-                                <h4>Poster Produk Unggulan</h4>
-                                <p>Penawaran produk pilihan dengan informasi harga dan pemesanan.</p>
+                                <h4>Promo Produk Unggulan — Pick Your Favorite</h4>
+                                <p>Iced Coffe (5K) &amp; Milky Blend (8K) siap dipesan sekarang.</p>
                             </figcaption>
                         </figure>
 
                         <figure class="gallery-item glass-card reveal-up delay-2" data-category="poster-jualan"
-                            data-title="Poster Paket Hemat &amp; Bundling"
-                            data-tag="Poster Jualan — Penawaran Spesial"
-                            data-icon="🏷️"
-                            data-desc="Poster penawaran paket hemat dan bundling produk perusahaan untuk pelanggan sekolah maupun umum."
+                            data-title="Promo Produk Unggulan — Corndog &amp; Takoyaki"
+                            data-tag="Poster Jualan — Makanan Unggulan"
+                            data-image="{{ asset('images/school/poster-promo-2.jpg') }}"
+                            data-desc="Poster promo terbaru produk unggulan Kelompok 014: Corndog 5K dan Takoyaki 6K. Pesan sekarang!"
                             tabindex="0" role="button">
-                            <div class="gallery-thumb poster-promo-thumb promo-cyan">
-                                <span class="thumb-tag">Poster Jualan</span>
-                                <span class="thumb-art" aria-hidden="true">🏷️</span>
-                                <span class="promo-label">PAKET HEMAT &amp; BUNDLING</span>
+                            <div class="gallery-thumb poster-photo-thumb">
+                                <img src="{{ asset('images/school/poster-promo-2.jpg') }}"
+                                    alt="Poster Promo Produk Unggulan — Corndog & Takoyaki" loading="lazy" />
+                                <span class="thumb-tag">Promo Unggulan</span>
                             </div>
                             <figcaption>
-                                <h4>Poster Paket Hemat</h4>
-                                <p>Promo paket bundling produk menarik dengan harga terjangkau.</p>
-                            </figcaption>
-                        </figure>
-
-                        <figure class="gallery-item glass-card reveal-up delay-3" data-category="poster-jualan"
-                            data-title="Poster Layanan &amp; Pemesanan Online"
-                            data-tag="Poster Jualan — Layanan Pelanggan"
-                            data-icon="📦"
-                            data-desc="Poster informasi cara pemesanan cepat, katalog digital, dan layanan pengiriman produk perusahaan."
-                            tabindex="0" role="button">
-                            <div class="gallery-thumb poster-promo-thumb promo-amber">
-                                <span class="thumb-tag">Poster Jualan</span>
-                                <span class="thumb-art" aria-hidden="true">📦</span>
-                                <span class="promo-label">ORDER MUDAH &amp; CEPAT</span>
-                            </div>
-                            <figcaption>
-                                <h4>Poster Layanan Pemesanan</h4>
-                                <p>Informasi pemesanan online dan layanan pelanggan cepat tanggap.</p>
+                                <h4>Promo Produk Unggulan — Corndog &amp; Takoyaki</h4>
+                                <p>Corndog (5K) &amp; Takoyaki (6K) promo terbaru siap dipesan.</p>
                             </figcaption>
                         </figure>
                     </div>

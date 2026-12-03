@@ -9,7 +9,7 @@ return [
         'group' => 'KGPCC14',
         'category' => 'Tanaman Obat & Hias',
         'badge_color' => '#2d6a4f',
-        'image' => 'images/tanaman/kumis-kucing.svg',
+        'image' => 'images/tanaman/kumis-kucing.jpg',
         'short_desc' => 'Tanaman herbal populer dengan benang sari panjang menyerupai kumis kucing yang berkhasiat menjaga kesehatan ginjal dan saluran kemih.',
         'description' => 'Kumis Kucing (Orthosiphon aristatus) adalah tanaman herbal semak tahunan yang termasuk dalam famili Lamiaceae. Tanaman ini sangat dikenal di Indonesia sebagai tanaman obat keluarga (TOGA) sekaligus tanaman hias pekarangan karena bunganya yang unik dengan benang sari panjang menjuntai ke luar menyerupai kumis kucing.',
         'characteristics' => [
@@ -45,7 +45,7 @@ return [
         'group' => 'KGPCC14',
         'category' => 'Tanaman Hias Daun & Braktea',
         'badge_color' => '#b91c1c',
-        'image' => 'images/tanaman/kastuba-merah.svg',
+        'image' => 'images/tanaman/kastuba-merah.jpg',
         'short_desc' => 'Tanaman hias ikonik dengan daun pelindung (braktea) berwarna merah menyala yang memikat sebagai dekorasi ruangan maupun taman.',
         'description' => 'Kastuba Merah (Euphorbia pulcherrima), yang juga dikenal sebagai Poinsettia, adalah tanaman hias semak yang terkenal karena warna merah cerah pada daun pelindungnya (braktea) di bagian pucuk. Banyak orang mengira bagian merah tersebut adalah bunga, padahal bunga aslinya berukuran kecil berwarna kuning di bagian tengah.',
         'characteristics' => [
@@ -80,7 +80,7 @@ return [
         'group' => 'KGPCC14',
         'category' => 'Tanaman Sukulen Obat & Hias',
         'badge_color' => '#15803d',
-        'image' => 'images/tanaman/lidah-buaya.svg',
+        'image' => 'images/tanaman/lidah-buaya.jpg',
         'short_desc' => 'Tanaman sukulen serbaguna dengan pelepah daging tebal penuh gel alami untuk perawatan kulit, rambut, serta penyaring udara.',
         'description' => 'Lidah Buaya (Aloe vera) adalah tanaman sukulen abadi yang sangat mudah dirawat dan kaya manfaat. Pelepahnya yang tebal menyimpan gel bening kaya air, vitamin, mineral, dan antioksidan sehingga sering dijuluki sebagai "tanaman sejuta manfaat" baik untuk kesehatan, kecantikan, maupun penghias ruangan.',
         'characteristics' => [
@@ -116,7 +116,7 @@ return [
         'group' => 'KGPCC14',
         'category' => 'Tanaman Hias Bunga',
         'badge_color' => '#9333ea',
-        'image' => 'images/tanaman/bunga-krisan.svg',
+        'image' => 'images/tanaman/bunga-krisan.jpg',
         'short_desc' => 'Tanaman hias berbunga lebat dengan kelopak ungu-magenta menawan yang tahan lama dan mampu menyerap polutan udara dalam ruangan.',
         'description' => 'Bunga Krisan (Chrysanthemum morifolium), atau sering disebut Seruni, adalah tanaman hias berbunga yang sangat digemari karena bentuk kelopaknya yang berlapis rapi, warna yang beragam (termasuk ungu keunguan yang cerah), serta daya mekarnya yang tahan lama. Krisan juga dikenal sebagai tanaman penyerap polutan udara alami.',
         'characteristics' => [
@@ -186,7 +186,7 @@ return [
         'group' => 'KGPCC14',
         'category' => 'Tanaman Hias Daun & Pagar',
         'badge_color' => '#ca8a04',
-        'image' => 'images/tanaman/pucuk-kuning.svg',
+        'image' => 'images/tanaman/pucuk-kuning.jpg',
         'short_desc' => 'Tanaman hias perdu berdaun kuning kehijauan cerah yang tumbuh rimbun, tahan panas, dan indah sebagai penghias halaman maupun pembatas taman.',
         'description' => 'Pucuk Kuning (sering merujuk pada Duranta erecta varietas Aurea atau Pangkas Kuning) adalah tanaman perdu hias yang digemari karena warna daun mudanya yang kuning keemasan cerah dan kontras dengan daun tua yang hijau segar. Tanaman ini mudah dibentuk, tahan panas matahari, dan tumbuh rimbun.',
         'characteristics' => [
