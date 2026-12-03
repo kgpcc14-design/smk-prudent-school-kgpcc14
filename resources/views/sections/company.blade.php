@@ -1,4 +1,4 @@
-﻿        <section id="perusahaan" class="section company-section">
+        <section id="perusahaan" class="section company-section">
             <div class="container">
                 <div class="section-header centered reveal-up">
                     <span class="section-tag">PUSAT INFORMASI PERUSAHAAN</span>

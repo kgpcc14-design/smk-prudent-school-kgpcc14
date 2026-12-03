@@ -1,4 +1,4 @@
-﻿        <!-- BAGIAN 2, 3, 4, 5 — PROFIL PROGRAM KEAHLIAN -->
+        <!-- BAGIAN 2, 3, 4, 5 — PROFIL PROGRAM KEAHLIAN -->
         <section id="jurusan" class="section">
             <div class="container">
                 <div class="section-header centered reveal-up">

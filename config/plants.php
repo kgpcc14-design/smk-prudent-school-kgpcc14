@@ -151,7 +151,7 @@ return [
         'group' => 'KGPCC14',
         'category' => 'Tanaman Hias Daun & Gantung',
         'badge_color' => '#047857',
-        'image' => 'images/tanaman/lili-paris.svg',
+        'image' => 'images/tanaman/lili-paris.jpg',
         'short_desc' => 'Tanaman hias berdaun pita belang hijau-putih yang anggun, sangat tangguh, dan terkenal sebagai pembersih udara alami terbaik.',
         'description' => 'Lili Paris (Chlorophytum comosum) atau Spider Plant adalah tanaman hias daun populer yang memiliki helaian daun ramping melengkung dengan kombinasi garis hijau dan putih krem. Tanaman ini sangat adaptif, cocok ditanam di pot meja, pot gantung, maupun sebagai tanaman penutup tepi taman.',
         'characteristics' => [
