@@ -1,4 +1,4 @@
-﻿        <!-- BAGIAN 1 — HALAMAN BERANDA (HOME) -->
+        <!-- BAGIAN 1 — HALAMAN BERANDA (HOME) -->
         <section id="beranda" class="hero-section">
             <div class="container">
                 <div class="hero-grid">

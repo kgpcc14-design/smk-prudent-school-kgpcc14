@@ -1,4 +1,4 @@
-﻿        <!-- BAGIAN TANAMAN — KOLEKSI TANAMAN KGPCC14 -->
+        <!-- BAGIAN TANAMAN — KOLEKSI TANAMAN KGPCC14 -->
         <section id="tanaman" class="section">
             <div class="container">
                 <div class="section-header reveal-up">

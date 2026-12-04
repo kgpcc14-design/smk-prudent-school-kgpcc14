@@ -1,4 +1,4 @@
-﻿@extends('layouts.library')
+@extends('layouts.library')
 
 @section('title', 'Kontak – PRUDENT LIBRARY')
 

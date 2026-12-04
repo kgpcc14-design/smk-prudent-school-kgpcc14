@@ -1,4 +1,4 @@
-﻿    <!-- Footer -->
+    <!-- Footer -->
     <footer class="site-footer">
         <div class="container footer-inner">
             <span>© 2026 SMK Prudent School. All Rights Reserved.</span>

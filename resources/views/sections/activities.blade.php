@@ -1,4 +1,4 @@
-﻿        <!-- BAGIAN 6 — HALAMAN KEGIATAN PEMBELAJARAN -->
+        <!-- BAGIAN 6 — HALAMAN KEGIATAN PEMBELAJARAN -->
         <section id="kegiatan" class="section">
             <div class="container">
                 <div class="section-header centered reveal-up">
