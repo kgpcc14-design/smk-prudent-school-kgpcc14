@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 
 namespace Database\Seeders;
 
@@ -30,7 +30,7 @@ class LibrarySeeder extends Seeder
         LibraryGallery::query()->where('is_demo', true)->delete();
 
         $categoriesData = [
-            ['name' => 'Buku Pelajaran', 'slug' => 'buku-pelajaran', 'description' => 'Koleksi utama buku teks mata pelajaran umum dan kejuruan SMK Manajemen Perkantoran PRUDENT SCHOOL.'],
+            ['name' => 'Buku Pelajaran', 'slug' => 'buku-pelajaran', 'description' => 'Koleksi utama buku teks mata pelajaran umum dan kejuruan SMK PRUDENT SCHOOL.'],
             ['name' => 'Kewirausahaan', 'slug' => 'kewirausahaan', 'description' => 'Prakarya, kewirausahaan, dan pengembangan jiwa usaha mandiri.'],
             ['name' => 'Matematika', 'slug' => 'matematika', 'description' => 'Buku pelajaran matematika terapan untuk SMK/MAK.'],
             ['name' => 'Ekonomi dan Bisnis', 'slug' => 'ekonomi-dan-bisnis', 'description' => 'Pengantar ekonomi, bisnis, dan pengelolaan usaha.'],
@@ -171,7 +171,7 @@ class LibrarySeeder extends Seeder
                 'title' => 'Ruang Utama Prudent Library',
                 'category' => 'Ruang Utama',
                 'image' => 'images/library/real-main-room.jpg',
-                'caption' => 'Suasana ruang utama Prudent Library SMK Manajemen Perkantoran PRUDENT SCHOOL yang nyaman untuk belajar dan membaca.',
+                'caption' => 'Suasana ruang utama Prudent Library SMK PRUDENT SCHOOL yang nyaman untuk belajar dan membaca.',
                 'is_demo' => false,
             ],
             [
@@ -196,21 +196,21 @@ class LibrarySeeder extends Seeder
 
         $officialSettings = [
             'library_name' => 'PRUDENT LIBRARY',
-            'institution_name' => 'SMK Manajemen Perkantoran PRUDENT SCHOOL',
+            'institution_name' => 'SMK PRUDENT SCHOOL',
             'tagline' => 'Every Book Opens a New World.',
             'subtagline' => 'Sebuah kantor pembelajaran di taman kehidupan.',
-            'about_profile' => 'SMK Manajemen Perkantoran PRUDENT SCHOOL adalah institusi pembelajaran formal kejuruan tingkat menengah yang bertujuan membentuk tenaga-tenaga sistem pendukung manajemen bisnis dan/atau perkantoran (Business Support Management System) yang terintegrasi dengan bisnis jasa layanan manajemen perkantoran (Virtual Office). Menghadirkan model pembelajaran yang langsung, nyata, hidup, dan esensial (Real Life – Job Spiritual – Learning) untuk membentuk generasi bangsa yang memiliki kecakapan tinggi sekaligus turut membantu menyelesaikan permasalahan ketenagakerjaan.',
-            'about_history' => "Prudent Library merupakan bagian dari lingkungan pendidikan SMK Manajemen Perkantoran PRUDENT SCHOOL yang hadir sebagai pusat sumber belajar, literasi, dan informasi bagi peserta didik, tenaga pendidik, serta seluruh warga sekolah.\n\nPerpustakaan menjadi sarana pendukung proses pembelajaran yang menghubungkan pengetahuan teoritis dengan pengalaman nyata melalui berbagai koleksi bahan bacaan, khususnya buku pelajaran, referensi kejuruan, dan pengetahuan umum.\n\nSeiring perkembangan teknologi informasi, Prudent Library diarahkan untuk mengembangkan layanan perpustakaan berbasis digital agar akses informasi menjadi lebih mudah, modern, dan efisien.",
+            'about_profile' => 'SMK PRUDENT SCHOOL adalah institusi pembelajaran formal kejuruan tingkat menengah yang bertujuan membentuk tenaga-tenaga sistem pendukung manajemen bisnis dan/atau perkantoran (Business Support Management System) yang terintegrasi dengan bisnis jasa layanan manajemen perkantoran (Virtual Office). Menghadirkan model pembelajaran yang langsung, nyata, hidup, dan esensial (Real Life – Job Spiritual – Learning) untuk membentuk generasi bangsa yang memiliki kecakapan tinggi sekaligus turut membantu menyelesaikan permasalahan ketenagakerjaan.',
+            'about_history' => "Prudent Library merupakan bagian dari lingkungan pendidikan SMK PRUDENT SCHOOL yang hadir sebagai pusat sumber belajar, literasi, dan informasi bagi peserta didik, tenaga pendidik, serta seluruh warga sekolah.\n\nPerpustakaan menjadi sarana pendukung proses pembelajaran yang menghubungkan pengetahuan teoritis dengan pengalaman nyata melalui berbagai koleksi bahan bacaan, khususnya buku pelajaran, referensi kejuruan, dan pengetahuan umum.\n\nSeiring perkembangan teknologi informasi, Prudent Library diarahkan untuk mengembangkan layanan perpustakaan berbasis digital agar akses informasi menjadi lebih mudah, modern, dan efisien.",
             'about_vision' => 'Sebuah kantor pembelajaran di taman kehidupan — menjadikan Prudent Library sebagai pusat literasi yang hidup, mendukung pembelajaran nyata, dan menumbuhkan wawasan peserta didik.',
             'about_mission' => "1. Menghasilkan profesional manajemen perkantoran berkualifikasi mahir dengan pengalaman kerja tiga tahun yang kompetitif, siap berkembang, dan siap menggapai kesuksesan kehidupan.\n2. Mengatasi permasalahan ketenagakerjaan melalui upaya menghasilkan lulusan yang 95% mampu menciptakan lapangan pekerjaan minimal untuk dirinya sendiri (self-employee) atau terserap di dunia kerja (employee), selambat-lambatnya pada lulusan angkatan keenam.\n3. Meningkatkan kualitas sumber daya manusia Indonesia melalui indeks kecakapan hidup (Life Skill Index) lulusan minimal 0,75 dari maksimal 1,00, selambat-lambatnya pada lulusan angkatan kedelapan.",
             'about_goals' => "1. SMK Prudent School merupakan institusi pendidikan formal menengah kejuruan sekaligus sebuah kantor institusi bisnis.\n2. SMK Prudent School adalah sebuah kantor dalam pengertian yang sesungguhnya dan seutuhnya.\n3. Pembelajaran manajemen perkantoran dilakukan langsung di dalam institusi bisnis jasa manajemen perkantoran (Virtual Office).\n4. Pembelajaran kecakapan vokasional merupakan bagian yang tidak terpisahkan dari pembelajaran kecakapan hidup.\n5. Pembelajaran tumbuh, berkembang, dapat diperbarui, dan terus berdialog dengan perubahan.",
-            'about_org_structure' => "Penanggung Jawab: Kepala SMK Manajemen Perkantoran PRUDENT SCHOOL\nPengelola Perpustakaan: Tim Layanan Pustaka & Literasi Sekolah",
+            'about_org_structure' => "Penanggung Jawab: Kepala SMK PRUDENT SCHOOL\nPengelola Perpustakaan: Tim Layanan Pustaka & Literasi Sekolah",
             'about_facilities' => "Ruang utama perpustakaan\nRak koleksi buku pelajaran dan kejuruan\nArea membaca dan diskusi siswa\nKatalog pencarian buku digital",
             'service_borrow_procedure' => "1. Pengunjung mencari buku melalui katalog digital atau rak perpustakaan.\n2. Bawa buku yang akan dipinjam ke meja petugas perpustakaan.\n3. Tunjukkan identitas siswa/anggota kepada petugas untuk pencatatan.\n4. Petugas mencatat kode buku dan tanggal batas pengembalian sesuai kebijakan sekolah.",
             'service_return_procedure' => "1. Kembalikan buku tepat waktu ke meja petugas perpustakaan.\n2. Petugas memeriksa kondisi fisik dan kelengkapan buku.\n3. Petugas memperbarui status peminjaman menjadi tersedia.",
-            'service_damaged_policy' => 'Apabila buku mengalami kerusakan atau hilang selama masa peminjaman, peminjam wajib melapor kepada petugas perpustakaan untuk penyelesaian sesuai ketentuan resmi SMK Manajemen Perkantoran PRUDENT SCHOOL.',
+            'service_damaged_policy' => 'Apabila buku mengalami kerusakan atau hilang selama masa peminjaman, peminjam wajib melapor kepada petugas perpustakaan untuk penyelesaian sesuai ketentuan resmi SMK PRUDENT SCHOOL.',
             'contact_address' => 'Jl. Tugu Karya I No.1A No 256, RT.005/RW.003, Poris Plawad Utara, Kec. Cipondoh, Kota Tangerang, Banten 15141',
-            'contact_location' => 'SMK Manajemen Perkantoran PRUDENT SCHOOL',
+            'contact_location' => 'SMK PRUDENT SCHOOL',
             'contact_hours' => 'Senin – Jumat: 07.30 – 15.00 WIB',
             'contact_email' => '',
             'contact_phone' => '',

@@ -1,4 +1,4 @@
-@extends('layouts.library')
+﻿@extends('layouts.library')
 
 @section('title', 'Galeri – PRUDENT LIBRARY')
 
@@ -7,7 +7,7 @@
         <div class="container">
             <span class="lib-kicker">DOKUMENTASI RESMI</span>
             <h1>EXPLORE OUR LIBRARY</h1>
-            <p>Dokumentasi ruang utama perpustakaan, rak koleksi buku, dan area membaca siswa SMK Manajemen Perkantoran PRUDENT SCHOOL. Klik foto untuk memperbesar.</p>
+            <p>Dokumentasi ruang utama perpustakaan, rak koleksi buku, dan area membaca siswa SMK PRUDENT SCHOOL. Klik foto untuk memperbesar.</p>
         </div>
     </section>
 

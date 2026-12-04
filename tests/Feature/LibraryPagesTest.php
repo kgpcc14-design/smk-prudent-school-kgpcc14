@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 
 namespace Tests\Feature;
 
@@ -29,7 +29,7 @@ class LibraryPagesTest extends TestCase
 
         $this->get(route('library.about'))
             ->assertStatus(200)
-            ->assertSee('SMK Manajemen Perkantoran PRUDENT SCHOOL')
+            ->assertSee('SMK PRUDENT SCHOOL')
             ->assertSee('Sebuah kantor pembelajaran di taman kehidupan');
         $this->get(route('library.catalog'))
             ->assertStatus(200)

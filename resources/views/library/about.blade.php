@@ -1,12 +1,12 @@
-@extends('layouts.library')
+﻿@extends('layouts.library')
 
-@section('title', 'Tentang Kami – PRUDENT LIBRARY | SMK Manajemen Perkantoran PRUDENT SCHOOL')
+@section('title', 'Tentang Kami – PRUDENT LIBRARY | SMK PRUDENT SCHOOL')
 
 @section('content')
     <section class="lib-page-banner">
         <div class="container">
             <span class="lib-kicker">COMPANY PROFILE &amp; SEJARAH</span>
-            <h1>SMK Manajemen Perkantoran PRUDENT SCHOOL</h1>
+            <h1>SMK PRUDENT SCHOOL</h1>
             <p>Mengenal identitas institusi, model pembelajaran Real Life – Job Spiritual – Learning, visi &amp; misi, serta sejarah Prudent Library.</p>
         </div>
     </section>
@@ -16,7 +16,7 @@
             <!-- Identitas & Gambaran Umum Institusi -->
             <article class="card reveal is-visible">
                 <span class="lib-kicker">IDENTITAS &amp; GAMBARAN UMUM INSTITUSI</span>
-                <h2>SMK Manajemen Perkantoran PRUDENT SCHOOL</h2>
+                <h2>SMK PRUDENT SCHOOL</h2>
                 <p style="color:var(--silver);font-size:1rem;margin-bottom:14px;">
                     {{ $settings['about_profile'] ?? '' }}
                 </p>

@@ -1,13 +1,13 @@
-@extends('layouts.library')
+﻿@extends('layouts.library')
 
-@section('title', 'PRUDENT LIBRARY — BEYOND THE PAGES | SMK Manajemen Perkantoran PRUDENT SCHOOL')
+@section('title', 'PRUDENT LIBRARY — BEYOND THE PAGES | SMK PRUDENT SCHOOL')
 
 @section('content')
     <!-- CINEMATIC HERO -->
     <section class="lib-hero">
         <div class="container lib-hero-grid">
             <div class="reveal is-visible">
-                <span class="lib-hero-tag">✦ PRUDENT LIBRARY • SMK MANAJEMEN PERKANTORAN PRUDENT SCHOOL</span>
+                <span class="lib-hero-tag">✦ PRUDENT LIBRARY • SMK PRUDENT SCHOOL</span>
                 <h1>BEYOND THE PAGES.</h1>
                 <div class="lib-hero-tagline">“Every Book Opens a New World.”</div>
                 <p>
@@ -50,7 +50,7 @@
                 <div>
                     <span class="lib-kicker">DOKUMENTASI ASLI PERPUSTAKAAN</span>
                     <h2>EXPLORE OUR LIBRARY</h2>
-                    <p>Ruang utama, rak koleksi buku, dan area membaca siswa SMK Manajemen Perkantoran PRUDENT SCHOOL. Klik foto untuk memperbesar.</p>
+                    <p>Ruang utama, rak koleksi buku, dan area membaca siswa SMK PRUDENT SCHOOL. Klik foto untuk memperbesar.</p>
                 </div>
                 <a href="{{ route('library.gallery') }}" class="btn btn-outline btn-sm">Buka Galeri →</a>
             </div>
@@ -80,7 +80,7 @@
                 <div>
                     <span class="lib-kicker">KOLEKSI BUKU PELAJARAN</span>
                     <h2>Buku Unggulan</h2>
-                    <p>Koleksi buku pelajaran dan referensi pendidikan SMK Manajemen Perkantoran PRUDENT SCHOOL.</p>
+                    <p>Koleksi buku pelajaran dan referensi pendidikan SMK PRUDENT SCHOOL.</p>
                 </div>
                 <a href="{{ route('library.catalog') }}" class="btn btn-outline btn-sm">Lihat Semua Katalog →</a>
             </div>

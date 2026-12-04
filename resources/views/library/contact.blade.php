@@ -1,4 +1,4 @@
-@extends('layouts.library')
+﻿@extends('layouts.library')
 
 @section('title', 'Kontak – PRUDENT LIBRARY')
 
@@ -6,7 +6,7 @@
     <section class="lib-page-banner">
         <div class="container">
             <h1>Kontak &amp; Lokasi Perpustakaan</h1>
-            <p>Informasi alamat, lokasi, jam operasional, dan buku tamu digital Prudent Library SMK Manajemen Perkantoran PRUDENT SCHOOL.</p>
+            <p>Informasi alamat, lokasi, jam operasional, dan buku tamu digital Prudent Library SMK PRUDENT SCHOOL.</p>
         </div>
     </section>
 
@@ -14,7 +14,7 @@
         <div class="container grid-2">
             <div class="card">
                 <span class="lib-kicker">INFORMASI RESMI</span>
-                <h3>Perpustakaan SMK Manajemen Perkantoran PRUDENT SCHOOL</h3>
+                <h3>Perpustakaan SMK PRUDENT SCHOOL</h3>
                 <div style="display:grid;gap:14px;margin-top:14px;font-size:0.93rem;">
                     @if (!empty($settings['contact_address']))
                         <div>
