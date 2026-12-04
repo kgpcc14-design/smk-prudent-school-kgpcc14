@@ -36,6 +36,7 @@
             <nav aria-label="Navigasi Prudent Library">
                 <ul class="lib-nav" id="libNav">
                     <li><a href="{{ route('library.home') }}" class="{{ request()->routeIs('library.home') ? 'active' : '' }}">Beranda</a></li>
+                    <li><a href="{{ route('library.tentang-perpustakaan') }}" class="{{ request()->routeIs('library.tentang-perpustakaan') ? 'active' : '' }}">Tentang Perpustakaan</a></li>
                     <li><a href="{{ route('library.about') }}" class="{{ request()->routeIs('library.about') ? 'active' : '' }}">Tentang Kami</a></li>
                     <li><a href="{{ route('library.catalog') }}" class="{{ request()->routeIs('library.catalog', 'library.book') ? 'active' : '' }}">Katalog Buku</a></li>
                     <li><a href="{{ route('library.rules') }}" class="{{ request()->routeIs('library.rules') ? 'active' : '' }}">Tata Tertib</a></li>

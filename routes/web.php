@@ -17,6 +17,12 @@ Route::prefix('tanaman')->name('plants.')->group(function () {
     Route::get('/{slug}', [PlantController::class, 'show'])->name('show');
 });
 
+Route::get('/tentang-perpustakaan', function () {
+    return view('tentang-perpustakaan.index', [
+        'settings' => \App\Models\LibrarySetting::allKeyed(),
+    ]);
+})->name('library.tentang-perpustakaan');
+
 Route::prefix('perpustakaan')->name('library.')->group(function () {
     Route::get('/', [LibraryController::class, 'home'])->name('home');
     Route::get('/tentang-kami', [LibraryController::class, 'about'])->name('about');
