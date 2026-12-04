@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PRUDENT LIBRARY — BEYOND THE PAGES | SMK Manajemen Perkantoran PRUDENT SCHOOL</title>
+    <meta name="description"
+        content="Prudent Library SMK Prudent School — Knowledge Begins Here. Pusat informasi dan layanan perpustakaan digital sekolah." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="../css/library.css" />
+</head>
+
+<body>
+    <div class="lib-cursor-glow" id="libCursorGlow" aria-hidden="true"></div>
+    <header class="lib-header">
+        <div class="container lib-nav-wrap">
+            <a href="../perpustakaan/index.html" class="lib-brand" aria-label="Prudent Library Beranda">
+                <div class="lib-brand-logo" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 6.5C9.5 4.8 5.5 5 3 6.5V19C5.5 17.5 9.5 17.3 12 19C14.5 17.3 18.5 17.5 21 19V6.5C18.5 5 14.5 4.8 12 6.5Z"
+                            stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                        <path d="M12 6.5V19" stroke="#D4AF37" stroke-width="2" />
+                    </svg>
+                </div>
+                <div>
+                    <span class="lib-brand-title">PRUDENT LIBRARY</span>
+                    <span class="lib-brand-sub">SMK PRUDENT SCHOOL</span>
+                </div>
+            </a>
+
+            <nav aria-label="Navigasi Prudent Library">
+                <ul class="lib-nav" id="libNav">
+                    <li><a href="../perpustakaan/index.html" class="">Beranda</a></li>
+                    <li><a href="../perpustakaan/tentang-kami.html" class="">Tentang Kami</a></li>
+                    <li><a href="../perpustakaan/katalog.html" class="">Katalog Buku</a></li>
+                    <li><a href="../perpustakaan/tata-tertib.html" class="">Tata Tertib</a></li>
+                    <li><a href="../perpustakaan/panduan.html" class="">Panduan Pengunjung</a></li>
+                    <li><a href="../perpustakaan/layanan.html" class="">Layanan</a></li>
+                    <li><a href="../perpustakaan/berita.html" class="">Informasi &amp; Berita</a></li>
+                    <li><a href="../perpustakaan/galeri.html" class="">Galeri</a></li>
+                    <li><a href="../perpustakaan/faq.html" class="">FAQ</a></li>
+                    <li><a href="../perpustakaan/kontak.html" class="">Kontak</a></li>
+                </ul>
+            </nav>
+
+            <div class="lib-nav-actions">
+                <button type="button" class="lib-icon-btn" id="libSearchToggle" aria-label="Cari buku" title="Cari Buku">
+                    🔍
+                </button>
+                                    <a href="../perpustakaan/admin/login" class="btn btn-primary btn-sm">Login Admin</a>
+                                <button type="button" class="lib-hamburger" id="libHamburger" aria-label="Buka menu navigasi"
+                    aria-expanded="false" aria-controls="libNav">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+
+        <div class="lib-search-drawer" id="libSearchDrawer">
+            <div class="container">
+                <form action="../perpustakaan/katalog" method="GET" class="lib-search-form">
+                    <input type="search" id="libQuickSearchInput" name="q" class="lib-input"
+                        placeholder="Cari judul buku, penulis, penerbit, atau kode buku (mis. PL-001)..." />
+                    <button type="submit" class="btn btn-primary">Cari Buku</button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <main>
+                
+            <!-- CINEMATIC HERO -->
+    <section class="lib-hero">
+        <div class="container lib-hero-grid">
+            <div class="reveal is-visible">
+                <span class="lib-hero-tag">✦ PRUDENT LIBRARY • SMK MANAJEMEN PERKANTORAN PRUDENT SCHOOL</span>
+                <h1>BEYOND THE PAGES.</h1>
+                <div class="lib-hero-tagline">“Every Book Opens a New World.”</div>
+                <p>
+                    Jelajahi dunia pengetahuan, temukan inspirasi, dan bangun masa depan melalui literasi
+                    di sebuah kantor pembelajaran di taman kehidupan.
+                </p>
+                <div class="lib-hero-actions">
+                    <a href="#explore-library" class="btn btn-gold">EXPLORE LIBRARY</a>
+                    <a href="../perpustakaan/katalog.html" class="btn btn-primary">DISCOVER BOOKS →</a>
+                </div>
+            </div>
+            <div class="lib-hero-visual">
+                <img src="../images/library/real-main-room.jpg" alt="Ruang Utama Prudent Library SMK Prudent School" />
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 1 — INTRODUCTION -->
+    <section id="intro" class="lib-section reveal">
+        <div class="container grid-2" style="align-items:center;">
+            <div>
+                <span class="lib-kicker">COMPANY PROFILE • PRUDENT LIBRARY</span>
+                <h2 style="font-size:clamp(1.8rem,3vw,2.5rem);margin-bottom:12px;">Welcome to Prudent Library.</h2>
+                <p style="color:var(--silver);margin-bottom:18px;">
+                    SMK Manajemen Perkantoran PRUDENT SCHOOL adalah institusi pembelajaran formal kejuruan tingkat menengah yang bertujuan membentuk tenaga-tenaga sistem pendukung manajemen bisnis dan/atau perkantoran (Business Support Management System) yang terintegrasi dengan bisnis jasa layanan manajemen perkantoran (Virtual Office). Menghadirkan model pembelajaran yang langsung, nyata, hidup, dan esensial (Real Life – Job Spiritual – Learning) untuk membentuk generasi bangsa yang memiliki kecakapan tinggi sekaligus turut membantu menyelesaikan permasalahan ketenagakerjaan.
+                </p>
+                <a href="../perpustakaan/tentang-kami.html" class="btn btn-outline btn-sm">Baca Company Profile &amp; Sejarah →</a>
+            </div>
+            <div class="card" style="padding:12px;">
+                <img src="../images/library/real-reading-area.jpg" alt="Area Membaca Siswa Prudent Library"
+                    style="border-radius:12px;width:100%;" loading="lazy" />
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2 — EXPLORE OUR LIBRARY (3 FOTO ASLI) -->
+    <section id="explore-library" class="lib-section lib-section-alt reveal">
+        <div class="container">
+            <div class="lib-section-head">
+                <div>
+                    <span class="lib-kicker">DOKUMENTASI ASLI PERPUSTAKAAN</span>
+                    <h2>EXPLORE OUR LIBRARY</h2>
+                    <p>Ruang utama, rak koleksi buku, dan area membaca siswa SMK Manajemen Perkantoran PRUDENT SCHOOL. Klik foto untuk memperbesar.</p>
+                </div>
+                <a href="../perpustakaan/galeri.html" class="btn btn-outline btn-sm">Buka Galeri →</a>
+            </div>
+
+            <div class="grid-3">
+                                    <div class="gallery-card"
+                        data-lightbox-img="../images/library/real-main-room.jpg"
+                        data-lightbox-title="Ruang Utama Prudent Library"
+                        data-lightbox-caption="Suasana ruang utama Prudent Library SMK Manajemen Perkantoran PRUDENT SCHOOL yang nyaman untuk belajar dan membaca.">
+                        <img src="../images/library/real-main-room.jpg" alt="Ruang Utama Prudent Library" loading="lazy" />
+                        <div class="gallery-card-body">
+                            <span class="lib-kicker" style="font-size:0.72rem;">Ruang Utama</span>
+                            <h3 style="font-size:1.05rem;margin-bottom:4px;">Ruang Utama Prudent Library</h3>
+                            <p style="margin:0;font-size:0.86rem;color:var(--silver);">Suasana ruang utama Prudent Library SMK Manajemen Perkantoran PRUDENT SCHOOL yang nyaman untuk belajar dan membaca.</p>
+                        </div>
+                    </div>
+                                    <div class="gallery-card"
+                        data-lightbox-img="../images/library/real-bookshelf.jpg"
+                        data-lightbox-title="Rak Koleksi Buku"
+                        data-lightbox-caption="Rak koleksi buku pelajaran dan referensi kejuruan yang tertata rapi sesuai klasifikasi.">
+                        <img src="../images/library/real-bookshelf.jpg" alt="Rak Koleksi Buku" loading="lazy" />
+                        <div class="gallery-card-body">
+                            <span class="lib-kicker" style="font-size:0.72rem;">Rak Buku</span>
+                            <h3 style="font-size:1.05rem;margin-bottom:4px;">Rak Koleksi Buku</h3>
+                            <p style="margin:0;font-size:0.86rem;color:var(--silver);">Rak koleksi buku pelajaran dan referensi kejuruan yang tertata rapi sesuai klasifikasi.</p>
+                        </div>
+                    </div>
+                                    <div class="gallery-card"
+                        data-lightbox-img="../images/library/real-reading-area.jpg"
+                        data-lightbox-title="Area Membaca Siswa"
+                        data-lightbox-caption="Meja dan area membaca yang digunakan siswa SMK Prudent School untuk belajar dan berdiskusi.">
+                        <img src="../images/library/real-reading-area.jpg" alt="Area Membaca Siswa" loading="lazy" />
+                        <div class="gallery-card-body">
+                            <span class="lib-kicker" style="font-size:0.72rem;">Area Membaca</span>
+                            <h3 style="font-size:1.05rem;margin-bottom:4px;">Area Membaca Siswa</h3>
+                            <p style="margin:0;font-size:0.86rem;color:var(--silver);">Meja dan area membaca yang digunakan siswa SMK Prudent School untuk belajar dan berdiskusi.</p>
+                        </div>
+                    </div>
+                            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3 — FEATURED BOOKS (3D TILT) -->
+    <section class="lib-section reveal">
+        <div class="container">
+            <div class="lib-section-head">
+                <div>
+                    <span class="lib-kicker">KOLEKSI BUKU PELAJARAN</span>
+                    <h2>Buku Unggulan</h2>
+                    <p>Koleksi buku pelajaran dan referensi pendidikan SMK Manajemen Perkantoran PRUDENT SCHOOL.</p>
+                </div>
+                <a href="../perpustakaan/katalog.html" class="btn btn-outline btn-sm">Lihat Semua Katalog →</a>
+            </div>
+            <div class="grid-4">
+                                    <article class="book-card" data-tilt>
+    <div class="book-cover">
+        <img src="../images/library/book-ekonomi-bisnis.jpg" alt="Sampul Pengantar Ekonomi dan Bisnis (SMK/MAK Kelas XI)" loading="lazy" />
+    </div>
+    <div class="book-body">
+        <span class="book-cat">Ekonomi dan Bisnis • PL-EKB-01</span>
+        <h3 class="book-title">Pengantar Ekonomi dan Bisnis (SMK/MAK Kelas XI)</h3>
+        <div class="book-meta">Dra. Atty Srie S., Teti Heryati, S.Pd. • 2014</div>
+        <div class="book-footer">
+                        <span class="status-pill status-available">Tersedia</span>
+            <a href="../perpustakaan/katalog/13.html" class="btn btn-outline btn-sm">Detail →</a>
+        </div>
+    </div>
+</article>
+                                    <article class="book-card" data-tilt>
+    <div class="book-cover">
+        <img src="../images/library/book-kewirausahaan.jpg" alt="Sampul Prakarya dan Kewirausahaan (Kelas X)" loading="lazy" />
+    </div>
+    <div class="book-body">
+        <span class="book-cat">Kewirausahaan • PL-KWU-01</span>
+        <h3 class="book-title">Prakarya dan Kewirausahaan (Kelas X)</h3>
+        <div class="book-meta">Kementerian Pendidikan dan Kebudayaan • 2017</div>
+        <div class="book-footer">
+                        <span class="status-pill status-available">Tersedia</span>
+            <a href="../perpustakaan/katalog/14.html" class="btn btn-outline btn-sm">Detail →</a>
+        </div>
+    </div>
+</article>
+                                    <article class="book-card" data-tilt>
+    <div class="book-cover">
+        <img src="../images/library/book-ipas.jpg" alt="Sampul Proyek IPAS: Ilmu Pengetahuan Alam dan Sosial (SMK/MAK Kelas X)" loading="lazy" />
+    </div>
+    <div class="book-body">
+        <span class="book-cat">IPAS • PL-IPA-01</span>
+        <h3 class="book-title">Proyek IPAS: Ilmu Pengetahuan Alam dan Sosial (SMK/MAK Kelas X)</h3>
+        <div class="book-meta">Dwi Harti, dkk. • 2022</div>
+        <div class="book-footer">
+                        <span class="status-pill status-available">Tersedia</span>
+            <a href="../perpustakaan/katalog/17.html" class="btn btn-outline btn-sm">Detail →</a>
+        </div>
+    </div>
+</article>
+                                    <article class="book-card" data-tilt>
+    <div class="book-cover">
+        <img src="../images/library/book-administrasi-perkantoran.jpg" alt="Sampul Pengantar Administrasi Perkantoran (SMK/MAK Kelas XI)" loading="lazy" />
+    </div>
+    <div class="book-body">
+        <span class="book-cat">Administrasi Perkantoran • PL-ADM-01</span>
+        <h3 class="book-title">Pengantar Administrasi Perkantoran (SMK/MAK Kelas XI)</h3>
+        <div class="book-meta">Toyib Aryanto, S.Pd., dkk. • 2014</div>
+        <div class="book-footer">
+                        <span class="status-pill status-available">Tersedia</span>
+            <a href="../perpustakaan/katalog/19.html" class="btn btn-outline btn-sm">Detail →</a>
+        </div>
+    </div>
+</article>
+                            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4 — FINAL CTA + QR CODE HUB + DIGITAL VISIT -->
+    <section class="lib-section lib-section-alt reveal">
+        <div class="container">
+            <div class="card" style="text-align:center;padding:44px 24px;margin-bottom:28px;background:linear-gradient(135deg, rgba(77,140,255,0.16), rgba(214,181,109,0.12));">
+                <span class="lib-kicker">PRUDENT LIBRARY</span>
+                <h2 style="font-size:clamp(1.8rem,3.5vw,2.6rem);margin-bottom:14px;">YOUR NEXT DISCOVERY STARTS HERE.</h2>
+                <a href="../perpustakaan/katalog.html" class="btn btn-gold">EXPLORE PRUDENT LIBRARY →</a>
+            </div>
+
+            <div class="grid-2">
+                <div class="card">
+                    <span class="lib-kicker">BUKU TAMU DIGITAL</span>
+                    <h3 style="margin-bottom:8px;">Formulir Kunjungan Digital</h3>
+                    <form action="../perpustakaan/kunjungan" method="POST" style="display:grid;gap:12px;">
+                        <input type="hidden" name="_token" value="" autocomplete="off">                        <input type="text" name="visitor_name" class="lib-input" placeholder="Nama Lengkap" required />
+                        <input type="text" name="visitor_class_or_role" class="lib-input" placeholder="Kelas / Status" required />
+                        <select name="purpose" class="lib-select" required>
+                            <option value="Membaca di Tempat">Membaca di Tempat</option>
+                            <option value="Meminjam Buku">Meminjam Buku</option>
+                            <option value="Mengembalikan Buku">Mengembalikan Buku</option>
+                            <option value="Mencari Referensi / Riset">Mencari Referensi / Riset</option>
+                        </select>
+                        <input type="text" name="notes" class="lib-input" placeholder="Catatan (Opsional)" />
+                        <button type="submit" class="btn btn-primary">Catat Kunjungan</button>
+                    </form>
+                </div>
+
+                <div class="card">
+                    <span class="lib-kicker">AKSES CEPAT QR CODE</span>
+                    <h3 style="margin-bottom:14px;">QR Code Halaman Penting (PNG &amp; SVG)</h3>
+                    <div class="grid-2" style="gap:14px;">
+                                                                            <div style="background:rgba(16,24,39,0.55);border:1px solid var(--border);border-radius:12px;padding:12px;text-align:center;">
+                                <div style="background:#fff;display:inline-block;padding:6px;border-radius:8px;margin-bottom:8px;">
+                                    <canvas id="qr-library-home" data-qr-canvas data-qr-url="../perpustakaan"></canvas>
+                                </div>
+                                <div style="font-size:0.82rem;font-weight:600;margin-bottom:6px;">Website Utama</div>
+                                <div style="display:flex;gap:6px;justify-content:center;">
+                                    <button type="button" class="btn btn-outline btn-sm" data-qr-download-png="qr-library-home">PNG</button>
+                                    <button type="button" class="btn btn-outline btn-sm" data-qr-download-svg="qr-library-home">SVG</button>
+                                </div>
+                            </div>
+                                                    <div style="background:rgba(16,24,39,0.55);border:1px solid var(--border);border-radius:12px;padding:12px;text-align:center;">
+                                <div style="background:#fff;display:inline-block;padding:6px;border-radius:8px;margin-bottom:8px;">
+                                    <canvas id="qr-library-catalog" data-qr-canvas data-qr-url="../perpustakaan/katalog"></canvas>
+                                </div>
+                                <div style="font-size:0.82rem;font-weight:600;margin-bottom:6px;">Katalog Buku</div>
+                                <div style="display:flex;gap:6px;justify-content:center;">
+                                    <button type="button" class="btn btn-outline btn-sm" data-qr-download-png="qr-library-catalog">PNG</button>
+                                    <button type="button" class="btn btn-outline btn-sm" data-qr-download-svg="qr-library-catalog">SVG</button>
+                                </div>
+                            </div>
+                                                    <div style="background:rgba(16,24,39,0.55);border:1px solid var(--border);border-radius:12px;padding:12px;text-align:center;">
+                                <div style="background:#fff;display:inline-block;padding:6px;border-radius:8px;margin-bottom:8px;">
+                                    <canvas id="qr-library-rules" data-qr-canvas data-qr-url="../perpustakaan/tata-tertib"></canvas>
+                                </div>
+                                <div style="font-size:0.82rem;font-weight:600;margin-bottom:6px;">Tata Tertib</div>
+                                <div style="display:flex;gap:6px;justify-content:center;">
+                                    <button type="button" class="btn btn-outline btn-sm" data-qr-download-png="qr-library-rules">PNG</button>
+                                    <button type="button" class="btn btn-outline btn-sm" data-qr-download-svg="qr-library-rules">SVG</button>
+                                </div>
+                            </div>
+                                                    <div style="background:rgba(16,24,39,0.55);border:1px solid var(--border);border-radius:12px;padding:12px;text-align:center;">
+                                <div style="background:#fff;display:inline-block;padding:6px;border-radius:8px;margin-bottom:8px;">
+                                    <canvas id="qr-library-guide" data-qr-canvas data-qr-url="../perpustakaan/panduan"></canvas>
+                                </div>
+                                <div style="font-size:0.82rem;font-weight:600;margin-bottom:6px;">Panduan</div>
+                                <div style="display:flex;gap:6px;justify-content:center;">
+                                    <button type="button" class="btn btn-outline btn-sm" data-qr-download-png="qr-library-guide">PNG</button>
+                                    <button type="button" class="btn btn-outline btn-sm" data-qr-download-svg="qr-library-guide">SVG</button>
+                                </div>
+                            </div>
+                                            </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <footer class="lib-footer">
+        <div class="container">
+            <div class="lib-footer-grid">
+                <div>
+                    <h3>PRUDENT LIBRARY</h3>
+                    <p style="color:#FDE68A;font-weight:600;margin-bottom:8px;">SMK PRUDENT SCHOOL</p>
+                    <p style="margin-bottom:10px;"><em>“Knowledge Begins Here.”</em> — Temukan Ilmu, Bangun Wawasan, Wujudkan Masa Depan.</p>
+                    <a href="http://localhost:8000" style="color:#93C5FD;font-size:0.88rem;">← Kembali ke Website Utama SMK Prudent School</a>
+                </div>
+                <div>
+                    <h4>Navigasi Website</h4>
+                    <ul class="lib-footer-links">
+                        <li><a href="../perpustakaan/index.html">Beranda</a></li>
+                        <li><a href="../perpustakaan/tentang-kami.html">Tentang Kami</a></li>
+                        <li><a href="../perpustakaan/katalog.html">Katalog Buku</a></li>
+                        <li><a href="../perpustakaan/tata-tertib.html">Tata Tertib</a></li>
+                        <li><a href="../perpustakaan/panduan.html">Panduan Pengunjung</a></li>
+                        <li><a href="../perpustakaan/layanan.html">Layanan</a></li>
+                        <li><a href="../perpustakaan/berita.html">Informasi &amp; Berita</a></li>
+                        <li><a href="../perpustakaan/galeri.html">Galeri</a></li>
+                        <li><a href="../perpustakaan/faq.html">FAQ</a></li>
+                        <li><a href="../perpustakaan/kontak.html">Kontak</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Kontak &amp; Jam Operasional</h4>
+                    <p style="font-size:0.88rem;margin-bottom:8px;">
+                        Jl. Tugu Karya I No.1A No 256, RT.005/RW.003, Poris Plawad Utara, Kec. Cipondoh, Kota Tangerang, Banten 15141
+                    </p>
+                    <p style="font-size:0.88rem;margin-bottom:8px;">
+                        <strong>Jam Operasional:</strong><br />
+                        Senin – Jumat: 07.30 – 15.00 WIB
+                    </p>
+                </div>
+            </div>
+            <div class="lib-footer-bottom">
+                <span>Copyright © 2026 Prudent Library. All Rights Reserved.</span>
+                <span>SMK Prudent School • Digital Library System</span>
+            </div>
+        </div>
+    </footer>
+
+    <div class="lib-lightbox" id="libLightbox" role="dialog" aria-modal="true">
+        <div class="lib-lightbox-box">
+            <button type="button" class="lib-lightbox-close" id="libLightboxClose" aria-label="Tutup">&times;</button>
+            <img id="libLightboxImg" src="" alt="" />
+            <div style="padding:16px 20px;">
+                <h4 id="libLightboxTitle" style="margin-bottom:4px;"></h4>
+                <p id="libLightboxCaption" style="margin:0;color:var(--text-muted);font-size:0.9rem;"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/library-qr.js"></script>
+    <script src="../js/library.js"></script>
+</body>
+
+</html>

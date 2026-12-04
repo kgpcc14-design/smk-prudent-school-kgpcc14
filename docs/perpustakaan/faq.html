@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FAQ – PRUDENT LIBRARY</title>
+    <meta name="description"
+        content="Prudent Library SMK Prudent School — Knowledge Begins Here. Pusat informasi dan layanan perpustakaan digital sekolah." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="../css/library.css" />
+</head>
+
+<body>
+    <div class="lib-cursor-glow" id="libCursorGlow" aria-hidden="true"></div>
+    <header class="lib-header">
+        <div class="container lib-nav-wrap">
+            <a href="../perpustakaan/index.html" class="lib-brand" aria-label="Prudent Library Beranda">
+                <div class="lib-brand-logo" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 6.5C9.5 4.8 5.5 5 3 6.5V19C5.5 17.5 9.5 17.3 12 19C14.5 17.3 18.5 17.5 21 19V6.5C18.5 5 14.5 4.8 12 6.5Z"
+                            stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                        <path d="M12 6.5V19" stroke="#D4AF37" stroke-width="2" />
+                    </svg>
+                </div>
+                <div>
+                    <span class="lib-brand-title">PRUDENT LIBRARY</span>
+                    <span class="lib-brand-sub">SMK PRUDENT SCHOOL</span>
+                </div>
+            </a>
+
+            <nav aria-label="Navigasi Prudent Library">
+                <ul class="lib-nav" id="libNav">
+                    <li><a href="../perpustakaan/index.html" class="">Beranda</a></li>
+                    <li><a href="../perpustakaan/tentang-kami.html" class="">Tentang Kami</a></li>
+                    <li><a href="../perpustakaan/katalog.html" class="">Katalog Buku</a></li>
+                    <li><a href="../perpustakaan/tata-tertib.html" class="">Tata Tertib</a></li>
+                    <li><a href="../perpustakaan/panduan.html" class="">Panduan Pengunjung</a></li>
+                    <li><a href="../perpustakaan/layanan.html" class="">Layanan</a></li>
+                    <li><a href="../perpustakaan/berita.html" class="">Informasi &amp; Berita</a></li>
+                    <li><a href="../perpustakaan/galeri.html" class="">Galeri</a></li>
+                    <li><a href="../perpustakaan/faq.html" class="">FAQ</a></li>
+                    <li><a href="../perpustakaan/kontak.html" class="">Kontak</a></li>
+                </ul>
+            </nav>
+
+            <div class="lib-nav-actions">
+                <button type="button" class="lib-icon-btn" id="libSearchToggle" aria-label="Cari buku" title="Cari Buku">
+                    🔍
+                </button>
+                                    <a href="../perpustakaan/admin/login" class="btn btn-primary btn-sm">Login Admin</a>
+                                <button type="button" class="lib-hamburger" id="libHamburger" aria-label="Buka menu navigasi"
+                    aria-expanded="false" aria-controls="libNav">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+
+        <div class="lib-search-drawer" id="libSearchDrawer">
+            <div class="container">
+                <form action="../perpustakaan/katalog" method="GET" class="lib-search-form">
+                    <input type="search" id="libQuickSearchInput" name="q" class="lib-input"
+                        placeholder="Cari judul buku, penulis, penerbit, atau kode buku (mis. PL-001)..." />
+                    <button type="submit" class="btn btn-primary">Cari Buku</button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <main>
+                
+            <section class="lib-page-banner">
+        <div class="container">
+            <h1>Pertanyaan yang Sering Diajukan (FAQ)</h1>
+            <p>Klik pertanyaan di bawah ini untuk membuka atau menutup jawabannya.</p>
+        </div>
+    </section>
+
+    <section class="lib-section">
+        <div class="container">
+            <div class="faq-list">
+                
+                                    <div class="faq-item open">
+                        <button type="button" class="faq-question" aria-expanded="true">
+                            <span>Bagaimana cara mengunjungi perpustakaan?</span>
+                            <span class="faq-chevron" aria-hidden="true">▾</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p style="margin:12px 0 0;">Pengunjung dapat datang langsung ke Prudent Library pada jam operasional sekolah, mengisi daftar kunjungan/buku tamu digital, dan mengikuti tata tertib yang berlaku.</p>
+                        </div>
+                    </div>
+                                    <div class="faq-item ">
+                        <button type="button" class="faq-question" aria-expanded="false">
+                            <span>Bagaimana cara meminjam buku?</span>
+                            <span class="faq-chevron" aria-hidden="true">▾</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p style="margin:12px 0 0;">Cari buku yang diinginkan melalui Katalog Buku atau rak, bawa ke meja petugas perpustakaan, lalu tunjukkan kartu identitas siswa/anggota untuk dicatat oleh petugas.</p>
+                        </div>
+                    </div>
+                                    <div class="faq-item ">
+                        <button type="button" class="faq-question" aria-expanded="false">
+                            <span>Berapa lama batas peminjaman?</span>
+                            <span class="faq-chevron" aria-hidden="true">▾</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p style="margin:12px 0 0;">Batas waktu peminjaman standar adalah sesuai kebijakan sekolah (umumnya hingga 7 hari kerja) dan dapat diperpanjang apabila tidak sedang dipesan pengunjung lain.</p>
+                        </div>
+                    </div>
+                                    <div class="faq-item ">
+                        <button type="button" class="faq-question" aria-expanded="false">
+                            <span>Apakah boleh membaca tanpa meminjam?</span>
+                            <span class="faq-chevron" aria-hidden="true">▾</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p style="margin:12px 0 0;">Tentu boleh. Pengunjung dapat membaca buku di area baca perpustakaan selama jam operasional, lalu meletakkan kembali buku pada tempat yang disediakan petugas.</p>
+                        </div>
+                    </div>
+                                    <div class="faq-item ">
+                        <button type="button" class="faq-question" aria-expanded="false">
+                            <span>Bagaimana jika buku tidak tersedia?</span>
+                            <span class="faq-chevron" aria-hidden="true">▾</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p style="margin:12px 0 0;">Jika status buku sedang Dipinjam, Anda dapat menanyakan perkiraan tanggal pengembalian kepada petugas atau mencari judul referensi lain yang sejenis di Katalog Buku.</p>
+                        </div>
+                    </div>
+                                    <div class="faq-item ">
+                        <button type="button" class="faq-question" aria-expanded="false">
+                            <span>Bagaimana jika buku rusak atau hilang?</span>
+                            <span class="faq-chevron" aria-hidden="true">▾</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p style="margin:12px 0 0;">Peminjam wajib segera melapor kepada petugas perpustakaan untuk dilakukan pendataan dan penyelesaian sesuai ketentuan serta kebijakan resmi SMK Prudent School.</p>
+                        </div>
+                    </div>
+                            </div>
+        </div>
+    </section>
+    </main>
+
+    <footer class="lib-footer">
+        <div class="container">
+            <div class="lib-footer-grid">
+                <div>
+                    <h3>PRUDENT LIBRARY</h3>
+                    <p style="color:#FDE68A;font-weight:600;margin-bottom:8px;">SMK PRUDENT SCHOOL</p>
+                    <p style="margin-bottom:10px;"><em>“Knowledge Begins Here.”</em> — Temukan Ilmu, Bangun Wawasan, Wujudkan Masa Depan.</p>
+                    <a href="http://localhost:8000" style="color:#93C5FD;font-size:0.88rem;">← Kembali ke Website Utama SMK Prudent School</a>
+                </div>
+                <div>
+                    <h4>Navigasi Website</h4>
+                    <ul class="lib-footer-links">
+                        <li><a href="../perpustakaan/index.html">Beranda</a></li>
+                        <li><a href="../perpustakaan/tentang-kami.html">Tentang Kami</a></li>
+                        <li><a href="../perpustakaan/katalog.html">Katalog Buku</a></li>
+                        <li><a href="../perpustakaan/tata-tertib.html">Tata Tertib</a></li>
+                        <li><a href="../perpustakaan/panduan.html">Panduan Pengunjung</a></li>
+                        <li><a href="../perpustakaan/layanan.html">Layanan</a></li>
+                        <li><a href="../perpustakaan/berita.html">Informasi &amp; Berita</a></li>
+                        <li><a href="../perpustakaan/galeri.html">Galeri</a></li>
+                        <li><a href="../perpustakaan/faq.html">FAQ</a></li>
+                        <li><a href="../perpustakaan/kontak.html">Kontak</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Kontak &amp; Jam Operasional</h4>
+                    <p style="font-size:0.88rem;margin-bottom:8px;">
+                        Jl. Tugu Karya I No.1A No 256, RT.005/RW.003, Poris Plawad Utara, Kec. Cipondoh, Kota Tangerang, Banten 15141
+                    </p>
+                    <p style="font-size:0.88rem;margin-bottom:8px;">
+                        <strong>Jam Operasional:</strong><br />
+                        Senin – Jumat: 07.30 – 15.00 WIB
+                    </p>
+                </div>
+            </div>
+            <div class="lib-footer-bottom">
+                <span>Copyright © 2026 Prudent Library. All Rights Reserved.</span>
+                <span>SMK Prudent School • Digital Library System</span>
+            </div>
+        </div>
+    </footer>
+
+    <div class="lib-lightbox" id="libLightbox" role="dialog" aria-modal="true">
+        <div class="lib-lightbox-box">
+            <button type="button" class="lib-lightbox-close" id="libLightboxClose" aria-label="Tutup">&times;</button>
+            <img id="libLightboxImg" src="" alt="" />
+            <div style="padding:16px 20px;">
+                <h4 id="libLightboxTitle" style="margin-bottom:4px;"></h4>
+                <p id="libLightboxCaption" style="margin:0;color:var(--text-muted);font-size:0.9rem;"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/library-qr.js"></script>
+    <script src="../js/library.js"></script>
+</body>
+
+</html>

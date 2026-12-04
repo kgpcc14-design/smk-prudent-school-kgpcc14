@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Ruang Perpustakaan">
+  <rect width="800" height="500" fill="#EBF2FA"/>
+  <rect x="40" y="40" width="720" height="420" rx="20" fill="#142D4E"/>
+  <rect x="85" y="90" width="630" height="220" rx="12" fill="#245B91" opacity="0.55"/>
+  <rect x="120" y="120" width="160" height="190" rx="8" fill="#0D1E36"/>
+  <rect x="320" y="120" width="160" height="190" rx="8" fill="#0D1E36"/>
+  <rect x="520" y="120" width="160" height="190" rx="8" fill="#0D1E36"/>
+  <rect x="110" y="345" width="580" height="24" rx="10" fill="#D4AF37"/>
+  <text x="400" y="425" text-anchor="middle" font-family="Poppins, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">RUANG UTAMA PRUDENT LIBRARY</text>
+</svg>

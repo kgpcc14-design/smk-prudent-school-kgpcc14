@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" role="img" aria-label="Ilustrasi Perpustakaan Modern Prudent Library">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D1E36"/>
+      <stop offset="60%" stop-color="#142D4E"/>
+      <stop offset="100%" stop-color="#245B91"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#D4AF37"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="540" rx="24" fill="url(#bg)"/>
+  <circle cx="660" cy="110" r="140" fill="#245B91" opacity="0.35"/>
+  <circle cx="140" cy="450" r="120" fill="#D4AF37" opacity="0.1"/>
+  <!-- Bookshelves -->
+  <rect x="70" y="95" width="210" height="310" rx="12" fill="#0B192C" stroke="#245B91" stroke-width="3"/>
+  <line x1="80" y1="195" x2="270" y2="195" stroke="#245B91" stroke-width="4"/>
+  <line x1="80" y1="295" x2="270" y2="295" stroke="#245B91" stroke-width="4"/>
+  <rect x="92" y="120" width="24" height="72" rx="3" fill="#3B82F6"/>
+  <rect x="120" y="132" width="20" height="60" rx="3" fill="#D4AF37"/>
+  <rect x="145" y="116" width="28" height="76" rx="3" fill="#E2E8F0"/>
+  <rect x="178" y="128" width="22" height="64" rx="3" fill="#60A5FA"/>
+  <rect x="205" y="118" width="26" height="74" rx="3" fill="#93C5FD"/>
+  <rect x="95" y="220" width="28" height="72" rx="3" fill="#FDE68A"/>
+  <rect x="128" y="228" width="22" height="64" rx="3" fill="#60A5FA"/>
+  <rect x="155" y="216" width="30" height="76" rx="3" fill="#1D4ED8"/>
+  <rect x="190" y="224" width="24" height="68" rx="3" fill="#F8FAFC"/>
+  <rect x="220" y="220" width="26" height="72" rx="3" fill="#D4AF37"/>
+  <!-- Open Book Centerpiece -->
+  <g transform="translate(340, 155)">
+    <path d="M180 40 C130 15, 45 20, 0 45 L0 230 C45 205, 130 200, 180 225 C230 200, 315 205, 360 230 L360 45 C315 20, 230 15, 180 40 Z" fill="#FFFFFF"/>
+    <path d="M180 40 L180 225" stroke="#CBD5E1" stroke-width="3"/>
+    <line x1="30" y1="80" x2="150" y2="74" stroke="#94A3B8" stroke-width="5" stroke-linecap="round"/>
+    <line x1="30" y1="106" x2="145" y2="100" stroke="#CBD5E1" stroke-width="5" stroke-linecap="round"/>
+    <line x1="30" y1="132" x2="150" y2="126" stroke="#CBD5E1" stroke-width="5" stroke-linecap="round"/>
+    <line x1="30" y1="158" x2="120" y2="154" stroke="#D4AF37" stroke-width="5" stroke-linecap="round"/>
+    <line x1="210" y1="74" x2="330" y2="80" stroke="#94A3B8" stroke-width="5" stroke-linecap="round"/>
+    <line x1="210" y1="100" x2="325" y2="106" stroke="#CBD5E1" stroke-width="5" stroke-linecap="round"/>
+    <line x1="210" y1="126" x2="330" y2="132" stroke="#CBD5E1" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="270" cy="166" r="22" fill="url(#gold)"/>
+  </g>
+  <!-- Reading Desk -->
+  <rect x="60" y="420" width="680" height="22" rx="11" fill="url(#gold)"/>
+  <text x="400" y="485" text-anchor="middle" font-family="Poppins, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">PRUDENT LIBRARY • KNOWLEDGE BEGINS HERE</text>
+</svg>

@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Katalog Buku – PRUDENT LIBRARY</title>
+    <meta name="description"
+        content="Prudent Library SMK Prudent School — Knowledge Begins Here. Pusat informasi dan layanan perpustakaan digital sekolah." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="../css/library.css" />
+</head>
+
+<body>
+    <div class="lib-cursor-glow" id="libCursorGlow" aria-hidden="true"></div>
+    <header class="lib-header">
+        <div class="container lib-nav-wrap">
+            <a href="../perpustakaan/index.html" class="lib-brand" aria-label="Prudent Library Beranda">
+                <div class="lib-brand-logo" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 6.5C9.5 4.8 5.5 5 3 6.5V19C5.5 17.5 9.5 17.3 12 19C14.5 17.3 18.5 17.5 21 19V6.5C18.5 5 14.5 4.8 12 6.5Z"
+                            stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                        <path d="M12 6.5V19" stroke="#D4AF37" stroke-width="2" />
+                    </svg>
+                </div>
+                <div>
+                    <span class="lib-brand-title">PRUDENT LIBRARY</span>
+                    <span class="lib-brand-sub">SMK PRUDENT SCHOOL</span>
+                </div>
+            </a>
+
+            <nav aria-label="Navigasi Prudent Library">
+                <ul class="lib-nav" id="libNav">
+                    <li><a href="../perpustakaan/index.html" class="">Beranda</a></li>
+                    <li><a href="../perpustakaan/tentang-kami.html" class="">Tentang Kami</a></li>
+                    <li><a href="../perpustakaan/katalog.html" class="">Katalog Buku</a></li>
+                    <li><a href="../perpustakaan/tata-tertib.html" class="">Tata Tertib</a></li>
+                    <li><a href="../perpustakaan/panduan.html" class="">Panduan Pengunjung</a></li>
+                    <li><a href="../perpustakaan/layanan.html" class="">Layanan</a></li>
+                    <li><a href="../perpustakaan/berita.html" class="">Informasi &amp; Berita</a></li>
+                    <li><a href="../perpustakaan/galeri.html" class="">Galeri</a></li>
+                    <li><a href="../perpustakaan/faq.html" class="">FAQ</a></li>
+                    <li><a href="../perpustakaan/kontak.html" class="">Kontak</a></li>
+                </ul>
+            </nav>
+
+            <div class="lib-nav-actions">
+                <button type="button" class="lib-icon-btn" id="libSearchToggle" aria-label="Cari buku" title="Cari Buku">
+                    🔍
+                </button>
+                                    <a href="../perpustakaan/admin/login" class="btn btn-primary btn-sm">Login Admin</a>
+                                <button type="button" class="lib-hamburger" id="libHamburger" aria-label="Buka menu navigasi"
+                    aria-expanded="false" aria-controls="libNav">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+
+        <div class="lib-search-drawer" id="libSearchDrawer">
+            <div class="container">
+                <form action="../perpustakaan/katalog" method="GET" class="lib-search-form">
+                    <input type="search" id="libQuickSearchInput" name="q" class="lib-input"
+                        placeholder="Cari judul buku, penulis, penerbit, atau kode buku (mis. PL-001)..." />
+                    <button type="submit" class="btn btn-primary">Cari Buku</button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <main>
+                
+            <section class="lib-page-banner">
+        <div class="container">
+            <span class="lib-kicker">KOLEKSI PUSTAKA</span>
+            <h1>Katalog Buku Digital</h1>
+            <p>Telusuri koleksi buku pelajaran dan referensi pendidikan Prudent Library berdasarkan kategori, judul, penulis, atau tahun terbit.</p>
+        </div>
+    </section>
+
+    <section class="lib-section">
+        <div class="container">
+            <!-- Visual Category Cards (13 Kategori tanpa jumlah angka) -->
+            <div style="margin-bottom:32px;">
+                <span class="lib-kicker">13 KATEGORI KOLEKSI</span>
+                <h2 style="margin-bottom:16px;">Jelajahi Berdasarkan Kategori</h2>
+                <div class="grid-4" style="gap:14px;">
+                                                                <a href="../perpustakaan/katalog?kategori=administrasi-perkantoran"
+                           class="card"
+                           style="padding:16px;display:flex;align-items:center;gap:12px;">
+                            <span style="font-size:1.5rem;">🗂️</span>
+                            <div>
+                                <div style="font-weight:700;font-size:0.92rem;color:var(--white);">Administrasi Perkantoran</div>
+                                                            </div>
+                        </a>
+                                            <a href="../perpustakaan/katalog?kategori=akuntansi"
+                           class="card"
+                           style="padding:16px;display:flex;align-items:center;gap:12px;">
+                            <span style="font-size:1.5rem;">🧾</span>
+                            <div>
+                                <div style="font-weight:700;font-size:0.92rem;color:var(--white);">Akuntansi</div>
+                                                            </div>
+                        </a>
+                                            <a href="../perpustakaan/katalog?kategori=bahasa-indonesia"
+                           class="card"
+                           style="padding:16px;display:flex;align-items:center;gap:12px;">
+                            <span style="font-size:1.5rem;">✍️</span>
+                            <div>
+                                <div style="font-weight:700;font-size:0.92rem;color:var(--white);">Bahasa Indonesia</div>
+                                                            </div>
+                        </a>
+                                            <a href="../perpustakaan/katalog?kategori=bahasa-inggris"
+                           class="card"
+                           style="padding:16px;display:flex;align-items:center;gap:12px;">
+                            <span style="font-size:1.5rem;">🌐</span>
+                            <div>
+                                <div style="font-weight:700;font-size:0.92rem;color:var(--white);">Bahasa Inggris</div>
+                                                            </div>
+                        </a>
+                                            <a href="../perpustakaan/katalog?kategori=buku-pelajaran"
+                           class="card"
+                           style="padding:16px;display:flex;align-items:center;gap:12px;border-color:var(--gold);background:linear-gradient(135deg, rgba(214,181,109,0.16), rgba(23,43,70,0.8));">
+                            <span style="font-size:1.5rem;">📘</span>
+                            <div>
+                                <div style="font-weight:700;font-size:0.92rem;color:var(--white);">Buku Pelajaran</div>
+                                                                    <span style="font-size:0.72rem;color:var(--gold);font-weight:600;">Kategori Utama</span>
+                                                            </div>
+                        </a>
+                                            <a href="../perpustakaan/katalog?kategori=ekonomi-dan-bisnis"
+                           class="card"
+                           style="padding:16px;display:flex;align-items:center;gap:12px;">
+                            <span style="font-size:1.5rem;">📊</span>
+                            <div>
+                                <div style="font-weight:700;font-size:0.92rem;color:var(--white);">Ekonomi dan Bisnis</div>
+                                                            </div>
+                        </a>
+                                            <a href="../perpustakaan/katalog?kategori=ipas"
+                           class="card"
+                           style="padding:16px;display:flex;align-items:center;gap:12px;">
+                            <span style="font-size:1.5rem;">🔬</span>
+                            <div>
+                                <div style="font-weight:700;font-size:0.92rem;color:var(--white);">IPAS</div>
+                                                            </div>
+                        </a>
+                                            <a href="../perpustakaan/katalog?kategori=kewirausahaan"
+                           class="card"
+                           style="padding:16px;display:flex;align-items:center;gap:12px;">
+                            <span style="font-size:1.5rem;">💡</span>
+                            <div>
+                                <div style="font-weight:700;font-size:0.92rem;color:var(--white);">Kewirausahaan</div>
+                                                            </div>
+                        </a>
+                                            <a href="../perpustakaan/katalog?kategori=matematika"
+                           class="card"
+                           style="padding:16px;display:flex;align-items:center;gap:12px;">
+                            <span style="font-size:1.5rem;">📐</span>
+                            <div>
+                                <div style="font-weight:700;font-size:0.92rem;color:var(--white);">Matematika</div>
+                                                            </div>
+                        </a>
+                                            <a href="../perpustakaan/katalog?kategori=multimedia"
+                           class="card"
+                           style="padding:16px;display:flex;align-items:center;gap:12px;">
+                            <span style="font-size:1.5rem;">🎬</span>
+                            <div>
+                                <div style="font-weight:700;font-size:0.92rem;color:var(--white);">Multimedia</div>
+                                                            </div>
+                        </a>
+                                            <a href="../perpustakaan/katalog?kategori=pendidikan-agama"
+                           class="card"
+                           style="padding:16px;display:flex;align-items:center;gap:12px;">
+                            <span style="font-size:1.5rem;">🕌</span>
+                            <div>
+                                <div style="font-weight:700;font-size:0.92rem;color:var(--white);">Pendidikan Agama</div>
+                                                            </div>
+                        </a>
+                                            <a href="../perpustakaan/katalog?kategori=sejarah-indonesia"
+                           class="card"
+                           style="padding:16px;display:flex;align-items:center;gap:12px;">
+                            <span style="font-size:1.5rem;">🏛️</span>
+                            <div>
+                                <div style="font-weight:700;font-size:0.92rem;color:var(--white);">Sejarah Indonesia</div>
+                                                            </div>
+                        </a>
+                                            <a href="../perpustakaan/katalog?kategori=teknologi-informasi"
+                           class="card"
+                           style="padding:16px;display:flex;align-items:center;gap:12px;">
+                            <span style="font-size:1.5rem;">💻</span>
+                            <div>
+                                <div style="font-weight:700;font-size:0.92rem;color:var(--white);">Teknologi Informasi</div>
+                                                            </div>
+                        </a>
+                                    </div>
+            </div>
+
+            <form action="../perpustakaan/katalog" method="GET" class="filter-bar">
+                <div>
+                    <label for="q" style="font-size:0.8rem;font-weight:600;display:block;margin-bottom:4px;">Cari Koleksi</label>
+                    <input type="search" id="q" name="q" value="" class="lib-input"
+                        placeholder="Judul, penulis, penerbit, atau kode..." />
+                </div>
+                <div>
+                    <label for="kategori" style="font-size:0.8rem;font-weight:600;display:block;margin-bottom:4px;">Kategori</label>
+                    <select id="kategori" name="kategori" class="lib-select">
+                        <option value="">Semua Kategori</option>
+                                                    <option value="administrasi-perkantoran" >
+                                Administrasi Perkantoran
+                            </option>
+                                                    <option value="akuntansi" >
+                                Akuntansi
+                            </option>
+                                                    <option value="bahasa-indonesia" >
+                                Bahasa Indonesia
+                            </option>
+                                                    <option value="bahasa-inggris" >
+                                Bahasa Inggris
+                            </option>
+                                                    <option value="buku-pelajaran" >
+                                Buku Pelajaran
+                            </option>
+                                                    <option value="ekonomi-dan-bisnis" >
+                                Ekonomi dan Bisnis
+                            </option>
+                                                    <option value="ipas" >
+                                IPAS
+                            </option>
+                                                    <option value="kewirausahaan" >
+                                Kewirausahaan
+                            </option>
+                                                    <option value="matematika" >
+                                Matematika
+                            </option>
+                                                    <option value="multimedia" >
+                                Multimedia
+                            </option>
+                                                    <option value="pendidikan-agama" >
+                                Pendidikan Agama
+                            </option>
+                                                    <option value="sejarah-indonesia" >
+                                Sejarah Indonesia
+                            </option>
+                                                    <option value="teknologi-informasi" >
+                                Teknologi Informasi
+                            </option>
+                                            </select>
+                </div>
+                <div>
+                    <label for="tahun" style="font-size:0.8rem;font-weight:600;display:block;margin-bottom:4px;">Tahun Terbit</label>
+                    <select id="tahun" name="tahun" class="lib-select">
+                        <option value="">Semua Tahun</option>
+                                                    <option value="2022" >2022</option>
+                                                    <option value="2018" >2018</option>
+                                                    <option value="2017" >2017</option>
+                                                    <option value="2014" >2014</option>
+                                            </select>
+                </div>
+                <div>
+                    <label for="urut" style="font-size:0.8rem;font-weight:600;display:block;margin-bottom:4px;">Urutkan</label>
+                    <select id="urut" name="urut" class="lib-select">
+                        <option value="terbaru" selected>Terbaru</option>
+                        <option value="judul" >Judul (A–Z)</option>
+                        <option value="kode" >Kode Inventaris</option>
+                    </select>
+                </div>
+                <div style="display:flex;gap:8px;">
+                    <button type="submit" class="btn btn-primary">Filter</button>
+                    <a href="../perpustakaan/katalog.html" class="btn btn-outline">Reset</a>
+                </div>
+            </form>
+
+                            <div class="grid-3">
+                                            <article class="book-card" data-tilt>
+    <div class="book-cover">
+        <img src="../images/library/book-ekonomi-bisnis.jpg" alt="Sampul Pengantar Ekonomi dan Bisnis (SMK/MAK Kelas XI)" loading="lazy" />
+    </div>
+    <div class="book-body">
+        <span class="book-cat">Ekonomi dan Bisnis • PL-EKB-01</span>
+        <h3 class="book-title">Pengantar Ekonomi dan Bisnis (SMK/MAK Kelas XI)</h3>
+        <div class="book-meta">Dra. Atty Srie S., Teti Heryati, S.Pd. • 2014</div>
+        <div class="book-footer">
+                        <span class="status-pill status-available">Tersedia</span>
+            <a href="../perpustakaan/katalog/13.html" class="btn btn-outline btn-sm">Detail →</a>
+        </div>
+    </div>
+</article>
+                                            <article class="book-card" data-tilt>
+    <div class="book-cover">
+        <img src="../images/library/book-kewirausahaan.jpg" alt="Sampul Prakarya dan Kewirausahaan (Kelas X)" loading="lazy" />
+    </div>
+    <div class="book-body">
+        <span class="book-cat">Kewirausahaan • PL-KWU-01</span>
+        <h3 class="book-title">Prakarya dan Kewirausahaan (Kelas X)</h3>
+        <div class="book-meta">Kementerian Pendidikan dan Kebudayaan • 2017</div>
+        <div class="book-footer">
+                        <span class="status-pill status-available">Tersedia</span>
+            <a href="../perpustakaan/katalog/14.html" class="btn btn-outline btn-sm">Detail →</a>
+        </div>
+    </div>
+</article>
+                                            <article class="book-card" data-tilt>
+    <div class="book-cover">
+        <img src="../images/library/book-matematika.jpg" alt="Sampul Matematika (SMA/MA/SMK/MAK Kelas XI)" loading="lazy" />
+    </div>
+    <div class="book-body">
+        <span class="book-cat">Matematika • PL-MTK-01</span>
+        <h3 class="book-title">Matematika (SMA/MA/SMK/MAK Kelas XI)</h3>
+        <div class="book-meta">Kementerian Pendidikan dan Kebudayaan • 2014</div>
+        <div class="book-footer">
+                        <span class="status-pill status-available">Tersedia</span>
+            <a href="../perpustakaan/katalog/15.html" class="btn btn-outline btn-sm">Detail →</a>
+        </div>
+    </div>
+</article>
+                                            <article class="book-card" data-tilt>
+    <div class="book-cover">
+        <img src="../images/library/book-bahasa-indonesia.jpg" alt="Sampul Bahasa Indonesia: Ekspresi Diri dan Akademik (Kelas XI)" loading="lazy" />
+    </div>
+    <div class="book-body">
+        <span class="book-cat">Bahasa Indonesia • PL-BIN-01</span>
+        <h3 class="book-title">Bahasa Indonesia: Ekspresi Diri dan Akademik (Kelas XI)</h3>
+        <div class="book-meta">Kementerian Pendidikan dan Kebudayaan • 2014</div>
+        <div class="book-footer">
+                        <span class="status-pill status-available">Tersedia</span>
+            <a href="../perpustakaan/katalog/16.html" class="btn btn-outline btn-sm">Detail →</a>
+        </div>
+    </div>
+</article>
+                                            <article class="book-card" data-tilt>
+    <div class="book-cover">
+        <img src="../images/library/book-ipas.jpg" alt="Sampul Proyek IPAS: Ilmu Pengetahuan Alam dan Sosial (SMK/MAK Kelas X)" loading="lazy" />
+    </div>
+    <div class="book-body">
+        <span class="book-cat">IPAS • PL-IPA-01</span>
+        <h3 class="book-title">Proyek IPAS: Ilmu Pengetahuan Alam dan Sosial (SMK/MAK Kelas X)</h3>
+        <div class="book-meta">Dwi Harti, dkk. • 2022</div>
+        <div class="book-footer">
+                        <span class="status-pill status-available">Tersedia</span>
+            <a href="../perpustakaan/katalog/17.html" class="btn btn-outline btn-sm">Detail →</a>
+        </div>
+    </div>
+</article>
+                                            <article class="book-card" data-tilt>
+    <div class="book-cover">
+        <img src="../images/library/book-sejarah-indonesia.jpg" alt="Sampul Sejarah Indonesia (SMA/MA/SMK/MAK Kelas X)" loading="lazy" />
+    </div>
+    <div class="book-body">
+        <span class="book-cat">Sejarah Indonesia • PL-SEJ-01</span>
+        <h3 class="book-title">Sejarah Indonesia (SMA/MA/SMK/MAK Kelas X)</h3>
+        <div class="book-meta">Kementerian Pendidikan dan Kebudayaan • 2017</div>
+        <div class="book-footer">
+                        <span class="status-pill status-available">Tersedia</span>
+            <a href="../perpustakaan/katalog/18.html" class="btn btn-outline btn-sm">Detail →</a>
+        </div>
+    </div>
+</article>
+                                            <article class="book-card" data-tilt>
+    <div class="book-cover">
+        <img src="../images/library/book-administrasi-perkantoran.jpg" alt="Sampul Pengantar Administrasi Perkantoran (SMK/MAK Kelas XI)" loading="lazy" />
+    </div>
+    <div class="book-body">
+        <span class="book-cat">Administrasi Perkantoran • PL-ADM-01</span>
+        <h3 class="book-title">Pengantar Administrasi Perkantoran (SMK/MAK Kelas XI)</h3>
+        <div class="book-meta">Toyib Aryanto, S.Pd., dkk. • 2014</div>
+        <div class="book-footer">
+                        <span class="status-pill status-available">Tersedia</span>
+            <a href="../perpustakaan/katalog/19.html" class="btn btn-outline btn-sm">Detail →</a>
+        </div>
+    </div>
+</article>
+                                            <article class="book-card" data-tilt>
+    <div class="book-cover">
+        <img src="../images/library/book-multimedia.jpg" alt="Sampul Animasi 2D dan 3D (Kompetensi Keahlian: Multimedia Kelas XI)" loading="lazy" />
+    </div>
+    <div class="book-body">
+        <span class="book-cat">Multimedia • PL-MUL-01</span>
+        <h3 class="book-title">Animasi 2D dan 3D (Kompetensi Keahlian: Multimedia Kelas XI)</h3>
+        <div class="book-meta">Rida Mulyadi • 2018</div>
+        <div class="book-footer">
+                        <span class="status-pill status-available">Tersedia</span>
+            <a href="../perpustakaan/katalog/20.html" class="btn btn-outline btn-sm">Detail →</a>
+        </div>
+    </div>
+</article>
+                                    </div>
+
+                <div style="margin-top:28px;display:flex;justify-content:center;">
+                    
+                </div>
+                    </div>
+    </section>
+    </main>
+
+    <footer class="lib-footer">
+        <div class="container">
+            <div class="lib-footer-grid">
+                <div>
+                    <h3>PRUDENT LIBRARY</h3>
+                    <p style="color:#FDE68A;font-weight:600;margin-bottom:8px;">SMK PRUDENT SCHOOL</p>
+                    <p style="margin-bottom:10px;"><em>“Knowledge Begins Here.”</em> — Temukan Ilmu, Bangun Wawasan, Wujudkan Masa Depan.</p>
+                    <a href="http://localhost:8000" style="color:#93C5FD;font-size:0.88rem;">← Kembali ke Website Utama SMK Prudent School</a>
+                </div>
+                <div>
+                    <h4>Navigasi Website</h4>
+                    <ul class="lib-footer-links">
+                        <li><a href="../perpustakaan/index.html">Beranda</a></li>
+                        <li><a href="../perpustakaan/tentang-kami.html">Tentang Kami</a></li>
+                        <li><a href="../perpustakaan/katalog.html">Katalog Buku</a></li>
+                        <li><a href="../perpustakaan/tata-tertib.html">Tata Tertib</a></li>
+                        <li><a href="../perpustakaan/panduan.html">Panduan Pengunjung</a></li>
+                        <li><a href="../perpustakaan/layanan.html">Layanan</a></li>
+                        <li><a href="../perpustakaan/berita.html">Informasi &amp; Berita</a></li>
+                        <li><a href="../perpustakaan/galeri.html">Galeri</a></li>
+                        <li><a href="../perpustakaan/faq.html">FAQ</a></li>
+                        <li><a href="../perpustakaan/kontak.html">Kontak</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Kontak &amp; Jam Operasional</h4>
+                    <p style="font-size:0.88rem;margin-bottom:8px;">
+                        Jl. Tugu Karya I No.1A No 256, RT.005/RW.003, Poris Plawad Utara, Kec. Cipondoh, Kota Tangerang, Banten 15141
+                    </p>
+                    <p style="font-size:0.88rem;margin-bottom:8px;">
+                        <strong>Jam Operasional:</strong><br />
+                        Senin – Jumat: 07.30 – 15.00 WIB
+                    </p>
+                </div>
+            </div>
+            <div class="lib-footer-bottom">
+                <span>Copyright © 2026 Prudent Library. All Rights Reserved.</span>
+                <span>SMK Prudent School • Digital Library System</span>
+            </div>
+        </div>
+    </footer>
+
+    <div class="lib-lightbox" id="libLightbox" role="dialog" aria-modal="true">
+        <div class="lib-lightbox-box">
+            <button type="button" class="lib-lightbox-close" id="libLightboxClose" aria-label="Tutup">&times;</button>
+            <img id="libLightboxImg" src="" alt="" />
+            <div style="padding:16px 20px;">
+                <h4 id="libLightboxTitle" style="margin-bottom:4px;"></h4>
+                <p id="libLightboxCaption" style="margin:0;color:var(--text-muted);font-size:0.9rem;"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/library-qr.js"></script>
+    <script src="../js/library.js"></script>
+</body>
+
+</html>

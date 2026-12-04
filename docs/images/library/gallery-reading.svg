@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Area Membaca">
+  <rect width="800" height="500" fill="#EBF2FA"/>
+  <rect x="60" y="50" width="680" height="400" rx="20" fill="#245B91"/>
+  <rect x="180" y="230" width="440" height="28" rx="10" fill="#D4AF37"/>
+  <rect x="220" y="258" width="20" height="100" fill="#142D4E"/>
+  <rect x="560" y="258" width="20" height="100" fill="#142D4E"/>
+  <path d="M400 130 C360 110, 300 115, 270 135 L270 220 C300 200, 360 195, 400 215 C440 195, 500 200, 530 220 L530 135 C500 115, 440 110, 400 130 Z" fill="#FFFFFF"/>
+  <text x="400" y="415" text-anchor="middle" font-family="Poppins, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">AREA MEMBACA NYAMAN</text>
+</svg>

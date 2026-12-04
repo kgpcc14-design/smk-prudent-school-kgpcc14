@@ -7,5 +7,6 @@
     @include('sections.company')
     @include('sections.about')
     @include('sections.plants')
+    @include('sections.perpustakaan')
     @include('sections.contact')
 @endsection

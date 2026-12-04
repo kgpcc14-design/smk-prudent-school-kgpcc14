@@ -64,6 +64,7 @@
                             @endforeach
                         </ul>
                     </li>
+                    <li><a href="{{ route('library.home') }}" class="nav-link">Perpustakaan</a></li>
                     <li><a href="#kontak" class="nav-link">Kontak</a></li>
                 </ul>
             </nav>

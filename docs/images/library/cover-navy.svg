@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480" role="img" aria-label="Sampul Buku Prudent Library">
+  <rect width="360" height="480" rx="18" fill="#142D4E"/>
+  <rect x="22" y="22" width="316" height="436" rx="12" fill="none" stroke="#D4AF37" stroke-width="3"/>
+  <circle cx="180" cy="185" r="64" fill="#245B91"/>
+  <path d="M180 155 C160 143, 130 146, 118 158 L118 214 C130 202, 160 199, 180 211 C200 199, 230 202, 242 214 L242 158 C230 146, 200 143, 180 155 Z" fill="#FFFFFF"/>
+  <text x="180" y="330" text-anchor="middle" font-family="Poppins, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">PRUDENT LIBRARY</text>
+  <text x="180" y="362" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" fill="#FDE68A">KOLEKSI PUSTAKA</text>
+</svg>

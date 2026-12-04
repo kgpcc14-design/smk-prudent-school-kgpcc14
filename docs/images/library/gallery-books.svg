@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Rak Koleksi Buku">
+  <rect width="800" height="500" fill="#F5F7FA"/>
+  <rect x="60" y="50" width="680" height="400" rx="20" fill="#142D4E"/>
+  <line x1="90" y1="200" x2="710" y2="200" stroke="#D4AF37" stroke-width="8"/>
+  <line x1="90" y1="340" x2="710" y2="340" stroke="#D4AF37" stroke-width="8"/>
+  <rect x="120" y="95" width="42" height="102" rx="4" fill="#3B82F6"/>
+  <rect x="172" y="110" width="38" height="87" rx="4" fill="#FDE68A"/>
+  <rect x="220" y="90" width="46" height="107" rx="4" fill="#FFFFFF"/>
+  <rect x="276" y="104" width="40" height="93" rx="4" fill="#60A5FA"/>
+  <rect x="326" y="96" width="44" height="101" rx="4" fill="#D4AF37"/>
+  <rect x="420" y="235" width="46" height="102" rx="4" fill="#93C5FD"/>
+  <rect x="476" y="245" width="40" height="92" rx="4" fill="#FFFFFF"/>
+  <rect x="526" y="230" width="48" height="107" rx="4" fill="#D4AF37"/>
+  <rect x="584" y="240" width="42" height="97" rx="4" fill="#3B82F6"/>
+  <text x="400" y="410" text-anchor="middle" font-family="Poppins, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">RAK KOLEKSI TERKLASIFIKASI</text>
+</svg>
