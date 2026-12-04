@@ -120,7 +120,7 @@
                         <figure class="gallery-item glass-card reveal-up delay-2" data-category="dokumentasi"
                             data-title="Dokumentasi Kampanye &amp; Review Poster Kebersihan"
                             data-tag="Dokumentasi — Publikasi Digital"
-                            data-image="assets/dokumentasi-aktivitas-2.jpg"
+                            data-image="{{ asset('images/school/dokumentasi-aktivitas-2.jpg') }}"
                             data-desc="Dokumentasi pengecekan dan sosialisasi poster kampanye kebersihan lingkungan melalui perangkat smartphone."
                             tabindex="0" role="button">
                             <div class="gallery-thumb gallery-media-thumb">
@@ -137,7 +137,7 @@
                         <figure class="gallery-item glass-card reveal-up delay-3" data-category="dokumentasi"
                             data-title="Dokumentasi Proses Editing Video Konten"
                             data-tag="Dokumentasi — Produksi Konten"
-                            data-image="assets/dokumentasi-aktivitas-3.jpg"
+                            data-image="{{ asset('images/school/dokumentasi-aktivitas-3.jpg') }}"
                             data-desc="Dokumentasi proses penyuntingan video kegiatan dan konten publikasi perusahaan."
                             tabindex="0" role="button">
                             <div class="gallery-thumb gallery-media-thumb">
@@ -205,7 +205,7 @@
                         <figure class="gallery-item glass-card reveal-up delay-1" data-category="pembuatan-konten"
                             data-title="Proses Editing Video Konten Perusahaan"
                             data-tag="Pembuatan Konten — Editing Video"
-                            data-image="assets/dokumentasi-aktivitas-3.jpg"
+                            data-image="{{ asset('images/school/dokumentasi-aktivitas-3.jpg') }}"
                             data-desc="Dokumentasi proses penyuntingan video dokumentasi dan konten publikasi menggunakan perangkat mobile."
                             tabindex="0" role="button">
                             <div class="gallery-thumb gallery-media-thumb">
@@ -222,7 +222,7 @@
                         <figure class="gallery-item glass-card reveal-up delay-2" data-category="pembuatan-konten"
                             data-title="Review Desain &amp; Materi Konten Visual"
                             data-tag="Pembuatan Konten — Desain Visual"
-                            data-image="assets/dokumentasi-aktivitas-2.jpg"
+                            data-image="{{ asset('images/school/dokumentasi-aktivitas-2.jpg') }}"
                             data-desc="Proses pengecekan hasil desain poster dan materi konten visual sebelum dipublikasikan."
                             tabindex="0" role="button">
                             <div class="gallery-thumb gallery-media-thumb">
@@ -248,6 +248,51 @@
                             <figcaption>
                                 <h4>Video Proses Pembuatan Konten</h4>
                                 <p>Rekaman aktivitas produksi dan kolaborasi tim pembuatan konten.</p>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="gallery-item gallery-video-item glass-card reveal-up delay-1"
+                            data-category="pembuatan-konten">
+                            <div class="gallery-thumb gallery-media-thumb gallery-video-thumb">
+                                <span class="thumb-tag">Video Konten 1</span>
+                                <video controls playsinline preload="metadata">
+                                    <source src="{{ asset('videos/dokumentasi-konten-1.mp4') }}" type="video/mp4" />
+                                    Browser Anda tidak mendukung pemutaran video.
+                                </video>
+                            </div>
+                            <figcaption>
+                                <h4>Video Dokumentasi Konten 1</h4>
+                                <p>Rekaman proses pengambilan gambar dan produksi konten tim.</p>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="gallery-item gallery-video-item glass-card reveal-up delay-2"
+                            data-category="pembuatan-konten">
+                            <div class="gallery-thumb gallery-media-thumb gallery-video-thumb">
+                                <span class="thumb-tag">Video Konten 2</span>
+                                <video controls playsinline preload="metadata">
+                                    <source src="{{ asset('videos/dokumentasi-konten-2.mp4') }}" type="video/mp4" />
+                                    Browser Anda tidak mendukung pemutaran video.
+                                </video>
+                            </div>
+                            <figcaption>
+                                <h4>Video Dokumentasi Konten 2</h4>
+                                <p>Aktivitas kreatif dan koordinasi pembuatan materi publikasi.</p>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="gallery-item gallery-video-item glass-card reveal-up delay-3"
+                            data-category="pembuatan-konten">
+                            <div class="gallery-thumb gallery-media-thumb gallery-video-thumb">
+                                <span class="thumb-tag">Video Konten 3</span>
+                                <video controls playsinline preload="metadata">
+                                    <source src="{{ asset('videos/dokumentasi-konten-3.mp4') }}" type="video/mp4" />
+                                    Browser Anda tidak mendukung pemutaran video.
+                                </video>
+                            </div>
+                            <figcaption>
+                                <h4>Video Dokumentasi Konten 3</h4>
+                                <p>Cuplikan dokumentasi produksi konten digital perusahaan.</p>
                             </figcaption>
                         </figure>
                     </div>
