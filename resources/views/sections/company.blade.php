@@ -153,7 +153,7 @@
 
                         <figure class="gallery-item glass-card reveal-up delay-4" data-category="dokumentasi"
                             data-title="Foto Kegiatan Perusahaan &amp; Tim" data-tag="Dokumentasi — Foto Kegiatan"
-                            data-image="assets/dokumentasi-kegiatan.jpg"
+                            data-image="{{ asset('images/school/dokumentasi-kegiatan.jpg') }}"
                             data-desc="Dokumentasi foto aktivitas dan kebersamaan tim dalam kegiatan operasional serta persiapan konten."
                             tabindex="0" role="button">
                             <div class="gallery-thumb gallery-media-thumb">
@@ -179,6 +179,51 @@
                             <figcaption>
                                 <h4>Video Dokumentasi Aktivitas</h4>
                                 <p>Rekaman keseharian pekerjaan dan koordinasi tim di lapangan.</p>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="gallery-item gallery-video-item glass-card reveal-up delay-2"
+                            data-category="dokumentasi">
+                            <div class="gallery-thumb gallery-media-thumb gallery-video-thumb">
+                                <span class="thumb-tag">Video Dokumentasi 1</span>
+                                <video controls playsinline preload="metadata">
+                                    <source src="{{ asset('videos/dokumentasi-konten-1.mp4') }}" type="video/mp4" />
+                                    Browser Anda tidak mendukung pemutaran video.
+                                </video>
+                            </div>
+                            <figcaption>
+                                <h4>Video Dokumentasi Kegiatan 1</h4>
+                                <p>Dokumentasi aktivitas lapangan dan kerja sama tim perusahaan.</p>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="gallery-item gallery-video-item glass-card reveal-up delay-3"
+                            data-category="dokumentasi">
+                            <div class="gallery-thumb gallery-media-thumb gallery-video-thumb">
+                                <span class="thumb-tag">Video Dokumentasi 2</span>
+                                <video controls playsinline preload="metadata">
+                                    <source src="{{ asset('videos/dokumentasi-konten-2.mp4') }}" type="video/mp4" />
+                                    Browser Anda tidak mendukung pemutaran video.
+                                </video>
+                            </div>
+                            <figcaption>
+                                <h4>Video Dokumentasi Kegiatan 2</h4>
+                                <p>Rekaman kegiatan harian dan koordinasi operasional tim.</p>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="gallery-item gallery-video-item glass-card reveal-up delay-4"
+                            data-category="dokumentasi">
+                            <div class="gallery-thumb gallery-media-thumb gallery-video-thumb">
+                                <span class="thumb-tag">Video Dokumentasi 3</span>
+                                <video controls playsinline preload="metadata">
+                                    <source src="{{ asset('videos/dokumentasi-konten-3.mp4') }}" type="video/mp4" />
+                                    Browser Anda tidak mendukung pemutaran video.
+                                </video>
+                            </div>
+                            <figcaption>
+                                <h4>Video Dokumentasi Kegiatan 3</h4>
+                                <p>Cuplikan dokumentasi pelaksanaan kegiatan dan proyek perusahaan.</p>
                             </figcaption>
                         </figure>
                     </div>
